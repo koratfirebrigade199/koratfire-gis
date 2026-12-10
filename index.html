@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ระบบสารสนเทศเพื่อการจัดการสาธารณภัย เทศบาลนครนครราชสีมา</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <style>
+    :root {
+      --primary: #b91c1c;
+      --primary-dark: #7f1d1d;
+      --navy: #0f172a;
+      --glass: rgba(255, 255, 255, 0.96);
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.18);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Prompt', sans-serif; }
+    html, body { width: 100%; height: 100%; overflow: hidden; background: #e2e8f0; }
+
+    /* Header Bar */
+    .topbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: linear-gradient(135deg, #7f1d1d 0%, #b91c1c 55%, #991b1b 100%);
+      color: #fff; padding: 8px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.28);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-badge {
+      width: 40px; height: 40px; border-radius: 10px; background: rgba(255,255,255,0.16);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+    .brand-title h1 { font-size: clamp(0.86rem, 1.5vw, 1.15rem); font-weight: 700; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .brand-title p { font-size: clamp(0.68rem, 1.1vw, 0.82rem); color: #fecaca; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    .header-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .datetime-box {
+      background: rgba(15, 23, 42, 0.35); border: 1px solid rgba(255,255,255,0.22);
+      padding: 5px 11px; border-radius: 10px; text-align: right; line-height: 1.25;
+    }
+    .datetime-box .date-th { font-size: clamp(0.7rem, 1.1vw, 0.82rem); font-weight: 500; color: #fef08a; }
+    .datetime-box .time-th { font-size: clamp(0.78rem, 1.25vw, 0.95rem); font-weight: 700; font-variant-numeric: tabular-nums; }
+
+    .btn-admin {
+      background: #0f172a; color: #fff; border: 1px solid rgba(255,255,255,0.3);
+      padding: 7px 13px; border-radius: 10px; font-size: clamp(0.75rem, 1.15vw, 0.86rem);
+      font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 6px;
+      transition: 0.2s;
+    }
+    .btn-admin:hover { background: #1e293b; transform: translateY(-1px); }
+    .btn-admin.logged-in { background: #047857; border-color: #6ee7b7; }
+
+    /* Map Container */
+    #map { position: fixed; top: 56px; left: 0; right: 0; bottom: 0; z-index: 1; }
+
+    /* Right Collapsible Layer Panel */
+    .layer-panel {
+      position: fixed; top: 68px; right: 14px; z-index: 950;
+      width: 325px; max-width: calc(100vw - 28px);
+      background: var(--glass); backdrop-filter: blur(12px);
+      border-radius: 16px; box-shadow: var(--shadow);
+      border: 1px solid rgba(203, 213, 225, 0.85);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s;
+      max-height: calc(100vh - 84px); display: flex; flex-direction: column;
+    }
+    .layer-panel.collapsed { transform: translateX(calc(100% + 20px)); opacity: 0; pointer-events: none; }
+
+    .panel-toggle-tab {
+      position: fixed; top: 70px; right: 14px; z-index: 940;
+      background: #0f172a; color: #fff; border: none; border-radius: 12px;
+      padding: 9px 14px; font-size: 0.85rem; font-weight: 600; cursor: pointer;
+      box-shadow: var(--shadow); display: flex; align-items: center; gap: 7px;
+      transition: 0.2s;
+    }
+    .panel-toggle-tab:hover { background: #1e293b; }
+
+    .panel-header {
+      padding: 12px 15px; border-bottom: 1px solid #e2e8f0;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .panel-header h2 { font-size: 0.95rem; font-weight: 700; color: #0f172a; display: flex; align-items: center; gap: 7px; }
+    .btn-collapse {
+      background: #f1f5f9; border: none; width: 30px; height: 30px; border-radius: 8px;
+      cursor: pointer; color: #475569; font-weight: 700; display: flex; align-items: center; justify-content: center;
+    }
+    .btn-collapse:hover { background: #e2e8f0; color: #0f172a; }
+
+    .panel-body { padding: 10px 14px 14px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+
+    .search-box {
+      width: 100%; padding: 8px 11px; border-radius: 10px; border: 1px solid #cbd5e1;
+      font-size: 0.82rem; outline: none; background: #fff;
+    }
+    .search-box:focus { border-color: #b91c1c; }
+
+    /* Layer Switch Row */
+    .layer-item {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 10px; border-radius: 12px; background: #f8fafc;
+      border: 1px solid #e2e8f0; transition: 0.2s;
+    }
+    .layer-item:hover { background: #f1f5f9; }
+    .layer-info { display: flex; align-items: center; gap: 9px; min-width: 0; }
+    .layer-icon-badge {
+      width: 30px; height: 30px; border-radius: 8px; display: flex;
+      align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .layer-text { min-width: 0; }
+    .layer-name { font-size: 0.82rem; font-weight: 600; color: #1e293b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .layer-count { font-size: 0.71rem; color: #64748b; }
+
+    /* Sliding Left-Right Switch */
+    .switch { position: relative; display: inline-block; width: 46px; height: 25px; flex-shrink: 0; }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute; cursor: pointer; inset: 0; background-color: #cbd5e1;
+      transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1); border-radius: 999px;
+    }
+    .slider:before {
+      position: absolute; content: ""; height: 19px; width: 19px; left: 3px; bottom: 3px;
+      background-color: white; transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      border-radius: 50%; box-shadow: 0 2px 5px rgba(0,0,0,0.25);
+    }
+    input:checked + .slider { background-color: var(--sw-color, #dc2626); }
+    input:checked + .slider:before { transform: translateX(21px); }
+
+    /* Filter sub-box for Extinguishers */
+    .sub-filter {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px 8px;
+      background: #fef2f2; border-radius: 10px; border: 1px solid #fecaca;
+    }
+    .sub-filter select {
+      width: 100%; padding: 5px 6px; border-radius: 7px; border: 1px solid #fca5a5;
+      font-size: 0.74rem; background: #fff; color: #1e293b;
+    }
+
+    /* Admin Toolbar */
+    .admin-bar {
+      display: none; padding-top: 8px; border-top: 1px dashed #cbd5e1;
+      flex-direction: column; gap: 6px;
+    }
+    .admin-bar.active { display: flex; }
+    .admin-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .btn-sm {
+      padding: 7px 9px; border-radius: 8px; border: none; font-size: 0.76rem;
+      font-weight: 600; cursor: pointer; text-align: center;
+    }
+    .btn-add { background: #dc2626; color: #fff; }
+    .btn-sync { background: #0284c7; color: #fff; }
+
+    /* Custom Marker Pin */
+    .gis-pin {
+      width: 32px; height: 32px; border-radius: 50% 50% 50% 0;
+      transform: rotate(-45deg); display: flex; align-items: center; justify-content: center;
+      border: 2px solid #ffffff; box-shadow: 0 3px 8px rgba(0,0,0,0.38);
+    }
+    .gis-pin svg { transform: rotate(45deg); width: 17px; height: 17px; }
+
+    /* Popup Styling */
+    .leaflet-popup-content-wrapper { border-radius: 14px; padding: 2px; }
+    .popup-card { min-width: 225px; max-width: 280px; }
+    .popup-tag {
+      display: inline-block; font-size: 0.7rem; font-weight: 600; color: #fff;
+      padding: 2px 8px; border-radius: 999px; margin-bottom: 5px;
+    }
+    .popup-title { font-size: 0.92rem; font-weight: 700; color: #0f172a; margin-bottom: 5px; line-height: 1.3; }
+    .popup-row { font-size: 0.78rem; color: #334155; margin-bottom: 3px; line-height: 1.35; }
+    .popup-btns { display: flex; gap: 6px; margin-top: 8px; }
+    .popup-btn {
+      flex: 1; padding: 6px 8px; border-radius: 8px; border: none; font-size: 0.75rem;
+      font-weight: 600; cursor: pointer; text-align: center; text-decoration: none;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.58); z-index: 2000;
+      display: none; align-items: center; justify-content: center; padding: 16px;
+    }
+    .modal-backdrop.show { display: flex; }
+    .modal-card {
+      background: #fff; border-radius: 16px; width: 100%; max-width: 440px;
+      padding: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); max-height: 90vh; overflow-y: auto;
+    }
+    .modal-card h3 { font-size: 1.05rem; font-weight: 700; color: #0f172a; margin-bottom: 12px; }
+    .form-group { margin-bottom: 10px; }
+    .form-group label { display: block; font-size: 0.78rem; font-weight: 600; color: #475569; margin-bottom: 3px; }
+    .form-group input, .form-group select {
+      width: 100%; padding: 8px 10px; border-radius: 9px; border: 1px solid #cbd5e1; font-size: 0.85rem;
+    }
+    .modal-footer { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+
+    @media (max-width: 640px) {
+      .topbar { padding: 7px 10px; }
+      .brand-badge { width: 34px; height: 34px; }
+      .datetime-box { padding: 4px 8px; }
+      #map { top: 52px; }
+      .layer-panel { top: 60px; right: 10px; width: calc(100vw - 20px); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fef08a" stroke-width="2.2">
+          <path d="M12 2c1.5 3.5 5 5.5 5 9.5a5 5 0 0 1-10 0c0-1.6.7-3.1 1.8-4.2.2 1.4 1.2 2.2 2.2 2.2 0-2.8 1-5 1-7.5z"/>
+          <path d="M5 20h14"/>
+        </svg>
+      </div>
+      <div class="brand-title">
+        <h1>ระบบสารสนเทศเพื่อการจัดการสาธารณภัย เทศบาลนครนครราชสีมา</h1>
+        <p>NakhonRatchasima Fire Brigade GIS for Disaster Control</p>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <div class="datetime-box">
+        <div class="date-th" id="thDate">กำลังโหลดวันที่...</div>
+        <div class="time-th" id="thTime">00:00:00 น.</div>
+      </div>
+      <button class="btn-admin" id="adminBtn" onclick="handleAdminBtn()">
+        <span>🔐</span> <span id="adminBtnLabel">Admin</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Map -->
+  <div id="map"></div>
+
+  <!-- Toggle Tab when Collapsed -->
+  <button class="panel-toggle-tab" id="openPanelBtn" onclick="togglePanel(false)" style="display:none;">
+    <span>🗂️</span> ชั้นข้อมูล GIS
+  </button>
+
+  <!-- Right Collapsible Control Panel -->
+  <aside class="layer-panel" id="layerPanel">
+    <div class="panel-header">
+      <h2>🗂️ ชั้นข้อมูลสารสนเทศสาธารณภัย</h2>
+      <button class="btn-collapse" onclick="togglePanel(true)" title="ย่อซ่อนแผงควบคุม">❯</button>
+    </div>
+
+    <div class="panel-body">
+      <input type="text" class="search-box" id="searchInput" placeholder="🔍 ค้นหารหัสถัง, ชุมชน, สถานที่..." oninput="applyFilters()">
+
+      <!-- 1. ถังดับเพลิง (Sheet) -->
+      <div class="layer-item">
+        <div class="layer-info">
+          <div class="layer-icon-badge" style="background:#fee2e2; color:#dc2626;" id="badge-ext"></div>
+          <div class="layer-text">
+            <div class="layer-name">ถังดับเพลิง (Fire Extinguisher)</div>
+            <div class="layer-count" id="count-ext">กำลังโหลด...</div>
+          </div>
+        </div>
+        <label class="switch" style="--sw-color:#dc2626;">
+          <input type="checkbox" id="chk-ext" checked onchange="toggleLayer('ext')">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="sub-filter" id="extFilterBox">
+        <select id="filterStation" onchange="applyFilters()">
+          <option value="">ทุกสถานีดับเพลิง</option>
+          <option value="ส.ดพ.จอมสุรางค์">ส.ดพ.จอมสุรางค์</option>
+          <option value="ส.ดพ.สุรนารายณ์">ส.ดพ.สุรนารายณ์</option>
+        </select>
+        <select id="filterZone" onchange="applyFilters()">
+          <option value="">ทุกเขตพื้นที่</option>
+          <option value="1">เขต 1</option>
+          <option value="2">เขต 2</option>
+          <option value="3">เขต 3</option>
+          <option value="4">เขต 4</option>
+        </select>
+      </div>
+
+      <!-- 2. ท่อธารประปาดับเพลิง (Fire Hydrant) -->
+      <div class="layer-item">
+        <div class="layer-info">
+          <div class="layer-icon-badge" style="background:#ffe4e6; color:#e11d48;" id="badge-hydrant"></div>
+          <div class="layer-text">
+            <div class="layer-name">ท่อธารประปาดับเพลิง</div>
+            <div class="layer-count" id="count-hydrant">0 จุด</div>
+          </div>
+        </div>
+        <label class="switch" style="--sw-color:#e11d48;">
+          <input type="checkbox" id="chk-hydrant" onchange="toggleLayer('hydrant')">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <!-- 3. สถานีบริการน้ำมัน/แก๊ส -->
+      <div class="layer-item">
+        <div class="layer-info">
+          <div class="layer-icon-badge" style="background:#fef9c3; color:#ca8a04;" id="badge-gas"></div>
+          <div class="layer-text">
+            <div class="layer-name">สถานีบริการน้ำมัน/แก๊ส</div>
+            <div class="layer-count" id="count-gas">0 แห่ง</div>
+          </div>
+        </div>
+        <label class="switch" style="--sw-color:#eab308;">
+          <input type="checkbox" id="chk-gas" onchange="toggleLayer('gas')">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <!-- 4. สถานพยาบาล -->
+      <div class="layer-item">
+        <div class="layer-info">
+          <div class="layer-icon-badge" style="background:#e0f2fe; color:#0284c7;" id="badge-hospital"></div>
+          <div class="layer-text">
+            <div class="layer-name">สถานพยาบาล</div>
+            <div class="layer-count" id="count-hospital">0 แห่ง</div>
+          </div>
+        </div>
+        <label class="switch" style="--sw-color:#0284c7;">
+          <input type="checkbox" id="chk-hospital" onchange="toggleLayer('hospital')">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <!-- 5. อาคารสูง/ขนาดใหญ่/ป้ายโฆษณา -->
+      <div class="layer-item">
+        <div class="layer-info">
+          <div class="layer-icon-badge" style="background:#f1f5f9; color:#0f172a;" id="badge-building"></div>
+          <div class="layer-text">
+            <div class="layer-name">อาคารสูง/ขนาดใหญ่/ป้าย</div>
+            <div class="layer-count" id="count-building">0 แห่ง</div>
+          </div>
+        </div>
+        <label class="switch" style="--sw-color:#0f172a;">
+          <input type="checkbox" id="chk-building" onchange="toggleLayer('building')">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <!-- 6. สำนักงานราชการ -->
+      <div class="layer-item">
+        <div class="layer-info">
+          <div class="layer-icon-badge" style="background:#fef3c7; color:#78350f;" id="badge-official"></div>
+          <div class="layer-text">
+            <div class="layer-name">สำนักงานราชการ</div>
+            <div class="layer-count" id="count-official">0 แห่ง</div>
+          </div>
+        </div>
+        <label class="switch" style="--sw-color:#78350f;">
+          <input type="checkbox" id="chk-official" onchange="toggleLayer('official')">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <!-- 7. สถานศึกษา -->
+      <div class="layer-item">
+        <div class="layer-info">
+          <div class="layer-icon-badge" style="background:#dcfce7; color:#15803d;" id="badge-education"></div>
+          <div class="layer-text">
+            <div class="layer-name">สถานศึกษา</div>
+            <div class="layer-count" id="count-education">0 แห่ง</div>
+          </div>
+        </div>
+        <label class="switch" style="--sw-color:#16a34a;">
+          <input type="checkbox" id="chk-education" onchange="toggleLayer('education')">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <!-- Admin Controls -->
+      <div class="admin-bar" id="adminBar">
+        <div style="font-size:0.75rem; font-weight:700; color:#047857;">🛠️ โหมดผู้ดูแลระบบ (Admin)</div>
+        <div class="admin-actions">
+          <button class="btn-sm btn-add" onclick="openEditModal()">+ เพิ่มถังดับเพลิง</button>
+          <button class="btn-sm btn-sync" onclick="openSheetConfigModal()">⚙️ ตั้งค่าซิงค์ชีต</button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Admin Login Modal -->
+  <div class="modal-backdrop" id="loginModal">
+    <div class="modal-card" style="max-width:360px;">
+      <h3>🔐 เข้าสู่ระบบผู้ดูแลระบบ (Admin)</h3>
+      <div class="form-group">
+        <label>ชื่อผู้ใช้ (Username)</label>
+        <input type="text" id="loginUser" placeholder="Admin">
+      </div>
+      <div class="form-group">
+        <label>รหัสผ่าน (Password)</label>
+        <input type="password" id="loginPass" placeholder="••••" onkeydown="if(event.key==='Enter') doLogin()">
+      </div>
+      <div class="modal-footer">
+        <button class="btn-sm" style="background:#e2e8f0;" onclick="closeModal('loginModal')">ยกเลิก</button>
+        <button class="btn-sm btn-add" onclick="doLogin()">เข้าสู่ระบบ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add/Edit Fire Extinguisher Modal -->
+  <div class="modal-backdrop" id="editModal">
+    <div class="modal-card">
+      <h3 id="editModalTitle">🧯 บันทึกข้อมูลจุดติดตั้งถังดับเพลิง</h3>
+      <input type="hidden" id="editId">
+      <div class="form-group">
+        <label>รหัสถัง</label>
+        <input type="text" id="fCode" placeholder="เช่น 068/2565">
+      </div>
+      <div class="form-group">
+        <label>สถานีดับเพลิง</label>
+        <select id="fStation">
+          <option value="ส.ดพ.จอมสุรางค์">ส.ดพ.จอมสุรางค์</option>
+          <option value="ส.ดพ.สุรนารายณ์">ส.ดพ.สุรนารายณ์</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>เขต</label>
+        <input type="text" id="fZone" placeholder="1, 2, 3, 4">
+      </div>
+      <div class="form-group">
+        <label>สถานที่ติดตั้ง / ชุมชน</label>
+        <input type="text" id="fLocation" placeholder="ชื่อชุมชนหรือจุดติดตั้ง">
+      </div>
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+        <div class="form-group">
+          <label>Latitude</label>
+          <input type="number" step="any" id="fLat">
+        </div>
+        <div class="form-group">
+          <label>Longitude</label>
+          <input type="number" step="any" id="fLng">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>ผู้รับผิดชอบ</label>
+        <input type="text" id="fOfficer">
+      </div>
+      <div class="form-group">
+        <label>โทรศัพท์</label>
+        <input type="text" id="fPhone">
+      </div>
+      <div class="modal-footer">
+        <button class="btn-sm" style="background:#e2e8f0;" onclick="closeModal('editModal')">ยกเลิก</button>
+        <button class="btn-sm btn-add" onclick="saveExtinguisher()">บันทึกข้อมูล</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Google Sheet Web App URL Config Modal -->
+  <div class="modal-backdrop" id="sheetModal">
+    <div class="modal-card">
+      <h3>⚙️ เชื่อมต่อ Google Sheet อัตโนมัติ</h3>
+      <p style="font-size:0.78rem; color:#475569; margin-bottom:10px;">
+        วาง URL ของ Google Apps Script Web App ที่ Deploy แล้ว เพื่อให้ระบบบันทึก แก้ไข และลบข้อมูลลงในชีต <b>fire extinguisher</b> อัตโนมัติ
+      </p>
+      <div class="form-group">
+        <label>Google Apps Script Web App URL</label>
+        <input type="url" id="gasUrlInput" placeholder="https://script.google.com/macros/s/.../exec">
+      </div>
+      <div class="modal-footer">
+        <button class="btn-sm" style="background:#e2e8f0;" onclick="closeModal('sheetModal')">ปิด</button>
+        <button class="btn-sm btn-sync" onclick="saveGasUrl()">บันทึกการเชื่อมต่อ</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+// 1. Real-time Buddhist Era Clock
+function updateThaiClock() {
+  const now = new Date();
+  const months = ['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
+  const days = ['อาทิตย์','จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์'];
+  const d = now.getDate();
+  const m = months[now.getMonth()];
+  const y = now.getFullYear() + 543;
+  const dayName = days[now.getDay()];
+  const timeStr = now.toLocaleTimeString('th-TH', { hour12: false });
+  document.getElementById('thDate').textContent = `วัน${dayName}ที่ ${d} ${m} พ.ศ. ${y}`;
+  document.getElementById('thTime').textContent = `${timeStr} น.`;
+}
+setInterval(updateThaiClock, 1000);
+updateThaiClock();
+
+// 2. SVG Icons for All 7 Layers
+const ICONS_SVG = {
+  ext: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 2h4v2h3v2h-3v1.1A5.002 5.002 0 0 1 17 12v8a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2v-8a5.002 5.002 0 0 1 3-4.9V6H7V4h3V2zm2 7a3 3 0 0 0-3 3v8h6v-8a3 3 0 0 0-3-3z"/></svg>`,
+  hydrant: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a4 4 0 0 1 3.87 3H18v2h-1v2h2v4h-2v6h2v2H5v-2h2v-6H5V9h2V7H6V5h2.13A4 4 0 0 1 12 2zm0 9a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/></svg>`,
+  gas: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 10a1 1 0 0 1-1-1 1 1 0 0 1 1-1 1 1 0 0 1 1 1 1 1 0 0 1-1 1m-6 0H6V5h6m7.77 2.23.01-.01-3.72-3.72L15 4.56l2.11 2.11C16.17 7 15.5 7.93 15.5 9a2.5 2.5 0 0 0 2.5 2.5c.36 0 .69-.08 1-.21v7.21a1 1 0 0 1-1 1 1 1 0 0 1-1-1V14a2 2 0 0 0-2-2h-1V5a2 2 0 0 0-2-2H6c-1.11 0-2 .89-2 2v16h10v-7.5h1.5v5A2.5 2.5 0 0 0 18 21a2.5 2.5 0 0 0 2.5-2.5V9c0-.69-.28-1.32-.73-1.77Z"/></svg>`,
+  hospital: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M10.5 2h3v6.8l5.89-3.4 1.5 2.6L15 11.4l5.89 3.4-1.5 2.6-5.89-3.4V22h-3v-8l-5.89 3.4-1.5-2.6L9 11.4 3.11 8l1.5-2.6L10.5 8.8V2z"/></svg>`,
+  building: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 21V3h10v6h8v12h-6v-4h-4v4H3zm2-2h2v-2H5v2zm0-4h2v-2H5v2zm0-4h2V9H5v2zm0-4h2V5H5v2zm4 8h2v-2H9v2zm0-4h2V9H9v2zm0-4h2V5H9v2zm6 12h2v-2h-2v2zm0-4h2v-2h-2v2z"/></svg>`,
+  official: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 2 7v2h20V7L12 2zm-7 9v7H3v2h18v-2h-2v-7h-2v7h-3v-7h-4v7H7v-7H5z"/></svg>`,
+  education: `<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm0 14.2L5 13.4V17l7 4 7-4v-3.6l-7 3.8z"/></svg>`
+};
+
+Object.keys(ICONS_SVG).forEach(k => {
+  const el = document.getElementById('badge-' + k);
+  if (el) el.innerHTML = ICONS_SVG[k];
+});
+
+function createPinIcon(type, bgColor, iconColor = '#ffffff') {
+  return L.divIcon({
+    className: '',
+    html: `<div class="gis-pin" style="background:${bgColor}; color:${iconColor};">${ICONS_SVG[type]}</div>`,
+    iconSize: [32, 32],
+    iconAnchor: [16, 32],
+    popupAnchor: [0, -30]
+  });
+}
+
+// 3. Initialize Map
+const map = L.map('map', { zoomControl: false }).setView([14.975, 102.092], 14);
+L.control.zoom({ position: 'bottomleft' }).addTo(map);
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '&copy; OpenStreetMap | เทศบาลนครนครราชสีมา'
+}).addTo(map);
+
+// Layer Groups
+const layers = {
+  ext: L.markerClusterGroup({ maxClusterRadius: 42 }),
+  hydrant: L.markerClusterGroup({ maxClusterRadius: 45 }),
+  gas: L.layerGroup(),
+  hospital: L.layerGroup(),
+  building: L.markerClusterGroup({ maxClusterRadius: 45 }),
+  official: L.markerClusterGroup({ maxClusterRadius: 45 }),
+  education: L.markerClusterGroup({ maxClusterRadius: 45 })
+};
+map.addLayer(layers.ext);
+
+// State
+let isAdmin = false;
+let gasWebAppUrl = localStorage.getItem('korat_gas_url') || '';
+let extinguishers = [];
+let kmlLayersData = { hydrants: [], gas: [], hospitals: [], buildings: [], officials: [], educations: [] };
+
+// Default fallback sample if layers_data.json not loaded yet
+const SAMPLE_EXT = [
+  { id: "17", code: "008/2565", station: "ส.ดพ.สุรนารายณ์", zone: "1", location: "ประปาพัฒนา", lat: 14.982097, lng: 102.095905, officer: "นายสง่า วิสาสะ", phone: "08-1879-0652" },
+  { id: "89", code: "068/2565", station: "ส.ดพ.จอมสุรางค์", zone: "1", location: "ประตูชุมพลพัฒนา", lat: 14.975569, lng: 102.099095, officer: "นายสมัคร มีแก้ว", phone: "06-5725-2805" }
+];
+
+// Load JSON datasets
+async function loadAllData() {
+  // Load KML converted JSON
+  try {
+    const res = await fetch('layers_data.json');
+    if (res.ok) kmlLayersData = await res.json();
+  } catch (e) { console.warn('Using empty KML fallback until layers_data.json is hosted'); }
+
+  // Load Fire Extinguisher data (Google Sheet -> localStorage -> extinguishers.json)
+  if (gasWebAppUrl) {
+    try {
+      const r = await fetch(gasWebAppUrl);
+      const j = await r.json();
+      if (Array.isArray(j) && j.length) extinguishers = j;
+    } catch (e) {}
+  }
+  if (!extinguishers.length) {
+    const saved = localStorage.getItem('korat_ext_data');
+    if (saved) {
+      extinguishers = JSON.parse(saved);
+    } else {
+      try {
+        const r2 = await fetch('extinguishers.json');
+        extinguishers = r2.ok ? await r2.json() : SAMPLE_EXT;
+      } catch (e) { extinguishers = SAMPLE_EXT; }
+    }
+  }
+  applyFilters();
+}
+
+function renderPointLayer(group, items, type, label, bgColor, iconColor = '#fff') {
+  group.clearLayers();
+  const icon = createPinIcon(type, bgColor, iconColor);
+  items.forEach(item => {
+    const marker = L.marker([item.lat, item.lng], { icon });
+    marker.bindPopup(`
+      <div class="popup-card">
+        <span class="popup-tag" style="background:${bgColor}; color:${iconColor};">${label}</span>
+        <div class="popup-title">${item.name}</div>
+        <div class="popup-row">${item.detail || ''}</div>
+        <div class="popup-row">📍 พิกัด: ${item.lat}, ${item.lng}</div>
+        <div class="popup-btns">
+          <a class="popup-btn" style="background:#0f172a; color:#fff;" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=${item.lat},${item.lng}">🧭 นำทาง</a>
+        </div>
+      </div>
+    `);
+    group.addLayer(marker);
+  });
+}
+
+function applyFilters() {
+  const q = document.getElementById('searchInput').value.trim().toLowerCase();
+  const st = document.getElementById('filterStation').value;
+  const zn = document.getElementById('filterZone').value;
+
+  // 1. Extinguishers
+  const filteredExt = extinguishers.filter(x => {
+    if (st && x.station !== st) return false;
+    if (zn && String(x.zone) !== zn) return false;
+    if (q && !`${x.code} ${x.location} ${x.station} ${x.officer}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById('count-ext').textContent = `${filteredExt.length} ถัง`;
+  layers.ext.clearLayers();
+  const extIcon = createPinIcon('ext', '#dc2626', '#ffffff');
+  filteredExt.forEach(item => {
+    const m = L.marker([item.lat, item.lng], { icon: extIcon });
+    const adminBtns = isAdmin ? `
+      <button class="popup-btn" style="background:#f59e0b; color:#fff;" onclick="openEditModal('${item.id}')">✏️ แก้ไข</button>
+      <button class="popup-btn" style="background:#dc2626; color:#fff;" onclick="deleteExtinguisher('${item.id}')">🗑️ ลบ</button>
+    ` : '';
+    m.bindPopup(`
+      <div class="popup-card">
+        <span class="popup-tag" style="background:#dc2626;">🧯 ถังดับเพลิง รหัส ${item.code}</span>
+        <div class="popup-title">${item.location}</div>
+        <div class="popup-row">🏢 <b>สถานี:</b> ${item.station} (เขต ${item.zone})</div>
+        <div class="popup-row">👤 <b>ผู้รับผิดชอบ:</b> ${item.officer}</div>
+        <div class="popup-row">📞 <b>โทร:</b> <a href="tel:${item.phone}">${item.phone}</a></div>
+        <div class="popup-row">📍 <b>พิกัด:</b> ${item.lat}, ${item.lng}</div>
+        <div class="popup-btns">
+          <a class="popup-btn" style="background:#0f172a; color:#fff;" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=${item.lat},${item.lng}">🧭 นำทาง</a>
+          ${adminBtns}
+        </div>
+      </div>
+    `);
+    layers.ext.addLayer(m);
+  });
+
+  // 2. KML Layers
+  const filterKml = arr => (arr || []).filter(x => !q || `${x.name} ${x.detail}`.toLowerCase().includes(q));
+
+  const hyd = filterKml(kmlLayersData.hydrants);
+  document.getElementById('count-hydrant').textContent = `${hyd.length} จุด`;
+  renderPointLayer(layers.hydrant, hyd, 'hydrant', '🚰 ท่อธารประปาดับเพลิง', '#e11d48', '#ffffff');
+
+  const gas = filterKml(kmlLayersData.gas);
+  document.getElementById('count-gas').textContent = `${gas.length} แห่ง`;
+  renderPointLayer(layers.gas, gas, 'gas', '⛽ สถานีบริการน้ำมัน/แก๊ส', '#eab308', '#0f172a');
+
+  const hos = filterKml(kmlLayersData.hospitals);
+  document.getElementById('count-hospital').textContent = `${hos.length} แห่ง`;
+  renderPointLayer(layers.hospital, hos, 'hospital', '🏥 สถานพยาบาล', '#0284c7', '#ffffff');
+
+  const bld = filterKml(kmlLayersData.buildings);
+  document.getElementById('count-building').textContent = `${bld.length} แห่ง`;
+  renderPointLayer(layers.building, bld, 'building', '🏢 อาคารสูง/ขนาดใหญ่/ป้าย', '#0f172a', '#ffffff');
+
+  const off = filterKml(kmlLayersData.officials);
+  document.getElementById('count-official').textContent = `${off.length} แห่ง`;
+  renderPointLayer(layers.official, off, 'official', '🏛️ สำนักงานราชการ', '#78350f', '#ffffff');
+
+  const edu = filterKml(kmlLayersData.educations);
+  document.getElementById('count-education').textContent = `${edu.length} แห่ง`;
+  renderPointLayer(layers.education, edu, 'education', '🎓 สถานศึกษา', '#16a34a', '#ffffff');
+}
+
+function toggleLayer(key) {
+  const checked = document.getElementById('chk-' + key).checked;
+  if (checked) map.addLayer(layers[key]);
+  else map.removeLayer(layers[key]);
+  if (key === 'ext') {
+    document.getElementById('extFilterBox').style.display = checked ? 'grid' : 'none';
+  }
+}
+
+function togglePanel(collapse) {
+  document.getElementById('layerPanel').classList.toggle('collapsed', collapse);
+  document.getElementById('openPanelBtn').style.display = collapse ? 'flex' : 'none';
+}
+
+// Admin Functions
+function handleAdminBtn() {
+  if (isAdmin) {
+    isAdmin = false;
+    document.getElementById('adminBtn').classList.remove('logged-in');
+    document.getElementById('adminBtnLabel').textContent = 'Admin';
+    document.getElementById('adminBar').classList.remove('active');
+    applyFilters();
+  } else {
+    document.getElementById('loginModal').classList.add('show');
+  }
+}
+
+function doLogin() {
+  const u = document.getElementById('loginUser').value.trim();
+  const p = document.getElementById('loginPass').value.trim();
+  if (u === 'Admin' && p === '1234') {
+    isAdmin = true;
+    closeModal('loginModal');
+    document.getElementById('adminBtn').classList.add('logged-in');
+    document.getElementById('adminBtnLabel').textContent = 'ออกจากระบบ Admin';
+    document.getElementById('adminBar').classList.add('active');
+    applyFilters();
+  } else {
+    alert('Username หรือ Password ไม่ถูกต้อง');
+  }
+}
+
+function openEditModal(id = '') {
+  document.getElementById('editId').value = id;
+  if (id) {
+    const item = extinguishers.find(x => String(x.id) === String(id));
+    if (!item) return;
+    document.getElementById('editModalTitle').textContent = '✏️ แก้ไขข้อมูลถังดับเพลิง';
+    document.getElementById('fCode').value = item.code;
+    document.getElementById('fStation').value = item.station;
+    document.getElementById('fZone').value = item.zone;
+    document.getElementById('fLocation').value = item.location;
+    document.getElementById('fLat').value = item.lat;
+    document.getElementById('fLng').value = item.lng;
+    document.getElementById('fOfficer').value = item.officer;
+    document.getElementById('fPhone').value = item.phone;
+  } else {
+    const c = map.getCenter();
+    document.getElementById('editModalTitle').textContent = '➕ เพิ่มจุดติดตั้งถังดับเพลิงใหม่';
+    document.getElementById('fCode').value = '';
+    document.getElementById('fZone').value = '1';
+    document.getElementById('fLocation').value = '';
+    document.getElementById('fLat').value = c.lat.toFixed(6);
+    document.getElementById('fLng').value = c.lng.toFixed(6);
+    document.getElementById('fOfficer').value = '';
+    document.getElementById('fPhone').value = '';
+  }
+  document.getElementById('editModal').classList.add('show');
+}
+
+async function syncSheet(action, payload) {
+  localStorage.setItem('korat_ext_data', JSON.stringify(extinguishers));
+  if (!gasWebAppUrl) return;
+  try {
+    await fetch(gasWebAppUrl, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action, data: payload })
+    });
+  } catch (e) { console.error(e); }
+}
+
+async function saveExtinguisher() {
+  const id = document.getElementById('editId').value;
+  const record = {
+    id: id || String(Date.now()),
+    code: document.getElementById('fCode').value.trim() || '-',
+    station: document.getElementById('fStation').value,
+    zone: document.getElementById('fZone').value.trim() || '1',
+    location: document.getElementById('fLocation').value.trim() || '-',
+    lat: parseFloat(document.getElementById('fLat').value),
+    lng: parseFloat(document.getElementById('fLng').value),
+    officer: document.getElementById('fOfficer').value.trim() || '-',
+    phone: document.getElementById('fPhone').value.trim() || '-'
+  };
+  if (isNaN(record.lat) || isNaN(record.lng)) return alert('กรุณาระบุพิกัด Latitude / Longitude ให้ถูกต้อง');
+
+  if (id) {
+    const idx = extinguishers.findIndex(x => String(x.id) === String(id));
+    if (idx > -1) extinguishers[idx] = record;
+    await syncSheet('update', record);
+  } else {
+    extinguishers.push(record);
+    await syncSheet('add', record);
+  }
+  closeModal('editModal');
+  applyFilters();
+}
+
+async function deleteExtinguisher(id) {
+  if (!confirm('ยืนยันการลบข้อมูลถังดับเพลิงรายการนี้?')) return;
+  extinguishers = extinguishers.filter(x => String(x.id) !== String(id));
+  await syncSheet('delete', { id });
+  applyFilters();
+}
+
+function openSheetConfigModal() {
+  document.getElementById('gasUrlInput').value = gasWebAppUrl;
+  document.getElementById('sheetModal').classList.add('show');
+}
+
+function saveGasUrl() {
+  gasWebAppUrl = document.getElementById('gasUrlInput').value.trim();
+  localStorage.setItem('korat_gas_url', gasWebAppUrl);
+  closeModal('sheetModal');
+  loadAllData();
+}
+
+function closeModal(id) {
+  document.getElementById(id).classList.remove('show');
+}
+
+loadAllData();
+</script>
+</body>
+</html>
