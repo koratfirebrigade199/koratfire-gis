@@ -1,0 +1,1286 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="educational_nakhon_ratchasima_03300102" id="educational_nakhon_ratchasima_03300102">
+	<SimpleField name="owner" type="string"></SimpleField>
+	<SimpleField name="address" type="string"></SimpleField>
+	<SimpleField name="phone" type="string"></SimpleField>
+	<SimpleField name="municipality_code" type="string"></SimpleField>
+	<SimpleField name="subdistrict_code" type="string"></SimpleField>
+	<SimpleField name="district_code" type="string"></SimpleField>
+	<SimpleField name="province_code" type="string"></SimpleField>
+	<SimpleField name="created_date" type="string"></SimpleField>
+	<SimpleField name="created_by" type="string"></SimpleField>
+	<SimpleField name="updated_date" type="string"></SimpleField>
+	<SimpleField name="updated_by" type="string"></SimpleField>
+	<SimpleField name="latitude" type="float"></SimpleField>
+	<SimpleField name="longitude" type="float"></SimpleField>
+	<SimpleField name="municipality_name" type="string"></SimpleField>
+	<SimpleField name="subdistrict" type="string"></SimpleField>
+	<SimpleField name="district" type="string"></SimpleField>
+	<SimpleField name="province" type="string"></SimpleField>
+	<SimpleField name="id" type="int"></SimpleField>
+</Schema>
+<Folder><name>educational_nakhon_ratchasima_03300102</name>
+  <Placemark id="educational_nakhon_ratchasima_03300102.1">
+	<name>โรงเรียนราชสีมาวิทยาลัย</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">1753 ถ.มิตรภาพ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 214 557</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.95215766</SimpleData>
+		<SimpleData name="longitude">102.03333026</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">0</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.033330260758,14.9521576593744</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.2">
+	<name>สำนักงานส่งเสริมการศึกษานอกระบบและการศึกษาตามอัธยาศัย จังหวัดนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">14 ถ.สืบศิริ ซ.3 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 243 350</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.96593078</SimpleData>
+		<SimpleData name="longitude">102.07075684</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.070756844262,14.9659307786885</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.3">
+	<name>โรงเรียนมารีย์วิทยา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">386 ถ.มุขมนตรี ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 255 669</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97398409</SimpleData>
+		<SimpleData name="longitude">102.07926299</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">2</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.079262990894,14.9739840898908</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.4">
+	<name>วิทยาลัยเทคโนโลยีช่างกลพณิชยการนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">700 ถ.กีฬากลาง ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 924 111</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.99452712</SimpleData>
+		<SimpleData name="longitude">102.10808813</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">3</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.108088134693,14.9945271238048</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.5">
+	<name>โรงเรียนเคหะประชาสามัคคี</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 211 235</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.94898747</SimpleData>
+		<SimpleData name="longitude">102.04185869</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">4</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.04185869293,14.948987471463</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.6">
+	<name>วิทยาลัยเทคโนโลยีมารีย์บริหารธุรกิจ</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">888 ถ.เดชอุดม ซ.4 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 205 316</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97020964</SimpleData>
+		<SimpleData name="longitude">102.0809648</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">5</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.080964796263,14.9702096417688</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.7">
+	<name>โรงเรียนวัดทุ่งสว่าง</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">74 ถ.พายัพทิศ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 244 540</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97427648</SimpleData>
+		<SimpleData name="longitude">102.11817743</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">6</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.118177432987,14.9742764775123</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.8">
+	<name>Mori Mori Montessori</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">138/36 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">065 323 5228</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.96509167</SimpleData>
+		<SimpleData name="longitude">102.04972865</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">7</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.049728654195,14.9650916729504</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.9">
+	<name>โรงเรียนอนุบาลทิพยปัญญา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">45 ซ.มหาชัย 1 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 922 567</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.99186916</SimpleData>
+		<SimpleData name="longitude">102.12378403</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">8</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.123784032533,14.9918691619941</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.10">
+	<name>โรงเรียนสีมาบริรักษ์</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">963 ถ.มุขมนตรี ซ.1/2 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">088 378 8170</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97099363</SimpleData>
+		<SimpleData name="longitude">102.06467884</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">9</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.064678841868,14.9709936348563</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.11">
+	<name>โรงเรียนสวนหม่อน</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">346 ถ.กีฬากลาง ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 258 994</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98503243</SimpleData>
+		<SimpleData name="longitude">102.10642734</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">10</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.106427341616,14.98503243118</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.12">
+	<name>โรงเรียนอนุบาลเยาวนารถ</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">58 ถ.ราชสีมา-ปักธงชัย ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">093 564 0837</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.95703288</SimpleData>
+		<SimpleData name="longitude">102.05271712</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">11</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.05271712155,14.9570328826404</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.13">
+	<name>โรงเรียนปลูกปัญญา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">306/22 ถ.มิตรภาพ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 927 117</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.99443546</SimpleData>
+		<SimpleData name="longitude">102.07083022</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">12</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.070830223604,14.9944354619223</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.14">
+	<name>มหาวิทยาลัยมหามกุฏราชวิทยาลัย</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">774 ถ.ราชดำเนิน ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 268 965</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97165508</SimpleData>
+		<SimpleData name="longitude">102.09788047</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">13</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.097880469749,14.9716550783732</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.15">
+	<name>โรงเรียนบ้านหัวทะเล</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">14 ถ.เบญจรงค์ ซ.2 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 230 502</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.9643486</SimpleData>
+		<SimpleData name="longitude">102.11053363</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">14</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.110533633276,14.9643485995842</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.16">
+	<name>โรงเรียนวัดสุทธจินดา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">774/1 ถ.ราชดำเนิน ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 247 329</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.971427</SimpleData>
+		<SimpleData name="longitude">102.09749477</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">15</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.097494768306,14.9714270045152</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.17">
+	<name>โรงเรียนบ้านหนองไผ่ล้อม</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">1231 ถ.เดชอุดม ซ.13/13 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 957 051</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.96188257</SimpleData>
+		<SimpleData name="longitude">102.08399975</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">16</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.083999749111,14.961882567132</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.18">
+	<name>โรงเรียนวัดโคกพรมตั้งตรงจิตร 7</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">82 ถ.มิตรภาพ ต.ในเมือง อ.เมืองนครราชสีมา จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 243 680</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97822987</SimpleData>
+		<SimpleData name="longitude">102.06806096</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">17</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.068060961998,14.9782298695972</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.19">
+	<name>โรงเรียนสุขานารี</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">547  ถ.โพธิ์กลาง ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 242 365</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97421354</SimpleData>
+		<SimpleData name="longitude">102.08847693</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">18</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.08847692543,14.9742135383047</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.20">
+	<name>โรงเรียนอนุบาลวัดสะแก</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">22 ถ.สุรนารี-เดชอุดม ซ.22 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 342 649</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97718393</SimpleData>
+		<SimpleData name="longitude">102.09703126</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">19</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09703125513,14.9771839295985</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.21">
+	<name>วิทยาลัยพยาบาลบรมราชชนนี นครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">177 ถ.ช้างเผือก ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 243 020</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98485391</SimpleData>
+		<SimpleData name="longitude">102.10172628</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">20</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.101726281789,14.9848539071765</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.22">
+	<name>โรงเรียนสมบูรณ์วิทยานุกูล</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 213 312</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.96915388</SimpleData>
+		<SimpleData name="longitude">102.06076586</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">21</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.060765862737,14.9691538843604</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.23">
+	<name>โรงเรียนอัสสัมชัญนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">3 ถ.มิตรภาพ ต.ในเมือง อ.เมืองนครราชสีมา จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 341 789</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98523325</SimpleData>
+		<SimpleData name="longitude">102.09267969</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">22</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.092679686438,14.9852332541282</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.24">
+	<name>ศูนย์แพทยศาสตรศึกษา โรงพยาบาลมหาราชนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">49 ถ.ช้างเผือก ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 235 222</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98607334</SimpleData>
+		<SimpleData name="longitude">102.09939745</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">23</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.099397451151,14.9860733426269</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.25">
+	<name>โรงเรียนรวมมิตรวิทยา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">90 ถ.ประจักษ์ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 242 458</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.9765438</SimpleData>
+		<SimpleData name="longitude">102.10695593</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">24</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.106955934545,14.9765437964829</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.26">
+	<name>โรงเรียนโคราชวิทยา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">73 ถ.อัษฎางค์ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 252 036</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97640524</SimpleData>
+		<SimpleData name="longitude">102.09991055</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">25</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.099910549975,14.9764052381386</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.27">
+	<name>มหาวิทยาลัยเทคโนโลยีราชมงคลอีสาน</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">744 ถ.สุรนารายณ์ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 233 000</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98768145</SimpleData>
+		<SimpleData name="longitude">102.11766999</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">26</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.117669991177,14.9876814521612</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.28">
+	<name>โรงเรียนวัดสระแก้ว</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">18 ถ.สรรพสิทธิ์ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 242 362</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97072006</SimpleData>
+		<SimpleData name="longitude">102.1016642</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">27</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.101664204679,14.9707200566602</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.29">
+	<name>มหาวิทยาลัยราชภัฏนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">340 ถ.สุรนารายณ์ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 009 009</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98528344</SimpleData>
+		<SimpleData name="longitude">102.11388645</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">28</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.113886445544,14.9852834378541</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.30">
+	<name>โรงเรียนอนุบาลบพิตร</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">48 ถ.พลล้าน ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 244 113</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97564331</SimpleData>
+		<SimpleData name="longitude">102.11298723</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">29</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.112987225514,14.9756433124292</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.31">
+	<name>วิทยาลัยเทคนิคนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">508 ถ.สุรนารี ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 242 002</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97671656</SimpleData>
+		<SimpleData name="longitude">102.08542425</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">30</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.085424247573,14.976716560822</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.32">
+	<name>โรงเรียนอนุบาลบวร นครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">181 ถ.พิบูลละเอียด ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 244 818</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.9712463</SimpleData>
+		<SimpleData name="longitude">102.08535776</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">31</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.085357759399,14.9712462997815</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.33">
+	<name>โรงเรียนอนุบาลดาวเรือง</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">630/1 ซ.ลำปรุ ถ.สืบสิริ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 246 285</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.9741055</SimpleData>
+		<SimpleData name="longitude">102.07003469</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">32</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.070034687298,14.9741055032162</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.34">
+	<name>วิทยาลัยอาชีวศึกษานคราราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">272 ถ.มิตรภาพ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 242 001</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98037519</SimpleData>
+		<SimpleData name="longitude">102.09954524</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">33</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.099545238177,14.9803751881657</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.35">
+	<name>โรงเรียนอนุบาลนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">250 ถ.ราชสีมา-โชคชัย ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 242 208</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98055811</SimpleData>
+		<SimpleData name="longitude">102.10073306</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">34</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.100733055003,14.9805581149004</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.36">
+	<name>โรงเรียนนครราชสีมาปัญญานุกูล</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">70 ถ.มิตรภาพ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 214 983</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.9494882</SimpleData>
+		<SimpleData name="longitude">102.03921087</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">35</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.03921087138,14.9494882020321</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.37">
+	<name>โรงเรียนเมืองนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">310 ถ.ราชสีมา-โชคชัย ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 242 364</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98037602</SimpleData>
+		<SimpleData name="longitude">102.09806544</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">36</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.098065441274,14.9803760226616</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.38">
+	<name>โรงเรียนบูรพาวิทยานุสรณ์</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">730 ถ.จอมพล ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 244 415</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97403375</SimpleData>
+		<SimpleData name="longitude">102.1111475</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">37</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.111147504387,14.9740337518503</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.39">
+	<name>โรงเรียนชลประทานสงเคราะห์</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">1223 ถ.สืบศิริ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 354 258</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.95655651</SimpleData>
+		<SimpleData name="longitude">102.07152568</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">38</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.071525680078,14.9565565119185</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.40">
+	<name>โรงเรียนอนุบาลคิดส์อะคาเดมี่</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">700 ถ.มุขมนตรี ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">081 878 1111</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97334421</SimpleData>
+		<SimpleData name="longitude">102.07587641</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">39</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.075876407349,14.9733442145014</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.41">
+	<name>โรงเรียนโคราชพิทยาคม</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">234 ซ.8 ถ.มิตรภาพ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 213 398</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97780835</SimpleData>
+		<SimpleData name="longitude">102.05701426</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">40</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.057014255034,14.9778083476519</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.42">
+	<name>โรงเรียนสาธิต มหาวิทยาลัยราชภัฏนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">340 ถ.สุรนารายณ์ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 341 367</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98235435</SimpleData>
+		<SimpleData name="longitude">102.11292742</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">41</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.112927421733,14.9823543454088</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.43">
+	<name>โรงเรียนอนุบาลบ้านคุณหนู</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">360 ถ.มหาดไทย ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 243 021</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97338023</SimpleData>
+		<SimpleData name="longitude">102.11219348</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">42</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.112193483607,14.9733802254098</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.44">
+	<name>โรงเรียนสามัคคีรถไฟ</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">464/1 ถ.เดชอุดม ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 243 600</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.9713215</SimpleData>
+		<SimpleData name="longitude">102.08250884</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">43</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.082508840167,14.9713214955442</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.45">
+	<name>โรงเรียนอนุบาลแสนยวิทยาภูมิ</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">82 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">061 076 9162</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.96568817</SimpleData>
+		<SimpleData name="longitude">102.05160351</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">44</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.051603505046,14.9656881722811</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.46">
+	<name>โรงเรียนอุบลรัตน์</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">182 ถ.สืบศิริ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 353 622</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.96502999</SimpleData>
+		<SimpleData name="longitude">102.06651322</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">45</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.06651322142,14.9650299864937</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.47">
+	<name>โรงเรียนบ้านหลักร้อย</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">ถ.มุขมนตรี ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 213 644</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.96627594</SimpleData>
+		<SimpleData name="longitude">102.05330153</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">46</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.053301530249,14.9662759448484</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.48">
+	<name>โรงเรียนสุรนารีวิทยา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">รัฐบาล</SimpleData>
+		<SimpleData name="address">248 ถ.มิตรภาพ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 255 740</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98049943</SimpleData>
+		<SimpleData name="longitude">102.10240697</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">47</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.102406967213,14.9804994262295</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.49">
+	<name>ศูนย์พัฒนาเด็กเล็กเทศบาลนครนครราชสีมา 2 (วัดสมอราย)</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">434 ถ.มุขมนตรี ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 243 200</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.07805996</SimpleData>
+		<SimpleData name="longitude">14.97365169</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">48</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.07805995668,14.9736516892407</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.50">
+	<name>โรงเรียนเทศบาล 2 วัดสมอราย</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">434 ถ.มุขมนตรี ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 243 200</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.07805912</SimpleData>
+		<SimpleData name="longitude">14.97371318</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">49</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.078059116894,14.9737131825939</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.51">
+	<name>โรงเรียนเทศบาล 1 บูรพาวิทยากร</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">756 ถ.จอมพล ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 243 500</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.11251648</SimpleData>
+		<SimpleData name="longitude">14.97464497</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">50</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.112516484642,14.9746449744027</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.52">
+	<name>โรงเรียนเทศบาล 3 ยมราชสามัคคี</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">281-283 ถ.ยมราช ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 242 309</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.10159429</SimpleData>
+		<SimpleData name="longitude">14.97781512</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">51</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.101594291809,14.977815121587</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.53">
+	<name>โรงเรียนกีฬาเทศบาลนครนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">522 ถ.กีฬากลาง ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 924 163</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.10839872</SimpleData>
+		<SimpleData name="longitude">14.98882837</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">52</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.108398720136,14.988828366041</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.54">
+	<name>โรงเรียนเทศบาล 4 เพาะชำ</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">263 ถ.มิตรภาพ-หนองคาย ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 244 136</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.09174722</SimpleData>
+		<SimpleData name="longitude">14.98418714</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">53</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09174721843,14.9841871416382</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.55">
+	<name>โรงเรียนเทศบาล 5 วัดป่าจิตตสามัคคี</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">205/1 ถ.มิตรภาพ 20 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 213 293</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.05434203</SimpleData>
+		<SimpleData name="longitude">14.96383367</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">54</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.05434202646,14.9638336714463</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.56">
+	<name>ศูนย์พัฒนาเด็กเล็กสวนหม่อน</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">346/1 ถ.กีฬากลาง ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 248 648</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.10604973</SimpleData>
+		<SimpleData name="longitude">14.98514055</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">55</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.106049734504,14.9851405488916</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.57">
+	<name>ศูนย์พัฒนาเด็กเล็กโรงเรียนชลประทานสงเคราะห์</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">1223 ถ.สืบศิริ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 354 258</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.07152959</SimpleData>
+		<SimpleData name="longitude">14.95654167</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">56</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.071529593563,14.956541671559</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.58">
+	<name>ศูนย์พัฒนาเด็กเล็กเทศบาลนครนครราชสีมา 1 (บูรพาวิทยากร)</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">756 ถ.จอมพล ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 257 569</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.11272601</SimpleData>
+		<SimpleData name="longitude">14.97464852</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">57</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.112726014566,14.9746485159974</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.59">
+	<name>ศูนย์พัฒนาเด็กเล็กโรงเรียนบ้านหลักร้อย</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">ถ.มุขมนตรี ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 352 698</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.05345741</SimpleData>
+		<SimpleData name="longitude">14.96560947</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">58</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.053457411752,14.9656094655306</coordinates></Point>
+  </Placemark>
+  <Placemark id="educational_nakhon_ratchasima_03300102.60">
+	<name>ศูนย์พัฒนาเด็กเล็กเคหะประชาสามัคคี</name>
+	<ExtendedData><SchemaData schemaUrl="#educational_nakhon_ratchasima_03300102">
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">978/1 ซ.15 ถ.มิตรภาพ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 214 012</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">102.04160055</SimpleData>
+		<SimpleData name="longitude">14.94974406</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+		<SimpleData name="id">59</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.041600547212,14.9497440644292</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

@@ -1,0 +1,2611 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="building__point_nakhon_ratchasima_03300102" id="building__point_nakhon_ratchasima_03300102">
+	<SimpleField name="id" type="int"></SimpleField>
+	<SimpleField name="height" type="string"></SimpleField>
+	<SimpleField name="municipality_code" type="string"></SimpleField>
+	<SimpleField name="acquired_year" type="string"></SimpleField>
+	<SimpleField name="area" type="string"></SimpleField>
+	<SimpleField name="building_type" type="string"></SimpleField>
+	<SimpleField name="buildings_type_require" type="string"></SimpleField>
+	<SimpleField name="owner" type="string"></SimpleField>
+	<SimpleField name="name_utilization" type="string"></SimpleField>
+	<SimpleField name="building_utilization" type="string"></SimpleField>
+	<SimpleField name="docnum_building_permition" type="string"></SimpleField>
+	<SimpleField name="date_permition" type="string"></SimpleField>
+	<SimpleField name="docnum_building_inspection" type="string"></SimpleField>
+	<SimpleField name="date_inspection" type="string"></SimpleField>
+	<SimpleField name="building_safetyinfo" type="string"></SimpleField>
+	<SimpleField name="building_name" type="string"></SimpleField>
+	<SimpleField name="floor" type="string"></SimpleField>
+	<SimpleField name="address_no" type="string"></SimpleField>
+	<SimpleField name="moo" type="string"></SimpleField>
+	<SimpleField name="subdistrict_name " type="string"></SimpleField>
+	<SimpleField name="district_name " type="string"></SimpleField>
+	<SimpleField name="province_name " type="string"></SimpleField>
+	<SimpleField name="municipality_name" type="string"></SimpleField>
+	<SimpleField name="latitude " type="float"></SimpleField>
+	<SimpleField name="longitude " type="float"></SimpleField>
+</Schema>
+<Folder><name>building__point_nakhon_ratchasima_03300102</name>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.1">
+	<description>(BB01) ป้ายฮอนด้า ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">1</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">ฮอนด้า</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.958925</SimpleData>
+		<SimpleData name="longitude ">102.045957</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.045957,14.958925,179.828349876619</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.2">
+	<description>(BB02) บริษัท ค็อกพิท ออโตไทร์ เซอร์วิส จำกัด ป้ายบนส่วนหนึ่งส่วนใด ของอาคารพื้นที่ ๔๐ ตร.ม</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">2</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">50</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท ค็อกพิท ออโตไทร์ เซอร์วิส จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9597</SimpleData>
+		<SimpleData name="longitude ">102.05127</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.05127,14.9597,197.685032590632</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.3">
+	<description>(BB03) ป้ายโฮมโปร ป้ายที่ติดตั้งบนพื้นดิน</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">3</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">โฮมโปร</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9780344</SimpleData>
+		<SimpleData name="longitude ">102.0526285</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0526285,14.9780344,193.215737823705</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.4">
+	<description>(BB04) บริษัท เมืองงามคลินิคยางยนต์ ป้ายบนส่วนหนึ่งส่วนใดของอาคารพื้นที่ ๓๗๕ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">4</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">375</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท เมืองงามคลินิคยางยนต์</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9800052</SimpleData>
+		<SimpleData name="longitude ">102.0798701</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0798701,14.9800052,187.617876280671</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.5">
+	<description>(BB05) บริษัท เมืองงามคลินิคยางยนต์ ป้ายบนดาดฟ้าอาคาร พื้นที่ ๓๗๕ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">5</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">375</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท เมืองงามคลินิคยางยนต์ </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9800052</SimpleData>
+		<SimpleData name="longitude ">102.0798701</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0798701,14.9800052,205.061887310543</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.6">
+	<description>(BB06) บริษัท ค็อกพิท ไอแอม ไทร์เซ็นเตอร์ โคราช จำกัดป้ายบนส่วนหนึ่งส่วนใด ของอาคาร ๖๖ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">6</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">66</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท ค็อกพิท ไอแอม ไทร์เซ็นเตอร์ โคราช จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9804668</SimpleData>
+		<SimpleData name="longitude ">102.0712577</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0712577,14.9804668,190.395449374467</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.7">
+	<description>(BB07) ป้าย ปตท. ป้ายที่ติดตั้งบนพื้นดินสูง ๑๕ เมตร./๓๕ ตร.ม. </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">7</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">35</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">ปตท.</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9883373</SimpleData>
+		<SimpleData name="longitude ">102.059709</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.059709,14.9883373,185.701590270479</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.8">
+	<description>(BB08) บริษัท โคราชชัยยางยนตร์ ๒๐๐๒ จำกัด ป้ายบนส่วนหนึ่งส่วนใดของอาคารพื้นที่ ๓๕ ตร.ม. </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">8</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">35</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท โคราชชัยยางยนตร์ ๒๐๐๒ จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99106</SimpleData>
+		<SimpleData name="longitude ">102.09756</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09756,14.99106,184.566657316915</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.9">
+	<description>(BB09) ห้างสรรพสินค้า แม็คโคร ซุปเปอร์เซ็นต์เตอร์ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">9</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">แม็คโคร</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.09357</SimpleData>
+		<SimpleData name="longitude ">102.09931</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09931,14.09357,183.05472211451</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.10">
+	<description>(BB10) ป้ายโตโยต้า ๑๙๘๘ ป้ายที่ติดตั้งบนพื้นดิน พื้นที่ ๒๙.๐๔ ตร.ม.; สูง ๑๕ เมตร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">10</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">29.04</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">โตโยต้า</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98858</SimpleData>
+		<SimpleData name="longitude ">102.09573</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09573,14.98858,192.753383593672</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.11">
+	<description>(BB11) สถานีบริการน้ำมัน ปตท. (P.R.) ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">11</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">ปตท.</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97967</SimpleData>
+		<SimpleData name="longitude ">102.08114</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.08114,14.97967,181.614361395374</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.12">
+	<description>(BB12) บริษัท เซียร์ แอสโซซิเอท จำกัด ป้ายที่ติดตั้งบนอาคาร </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">12</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท เซียร์ แอสโซซิเอท จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98296</SimpleData>
+		<SimpleData name="longitude ">102.09125</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09125,14.98296,179.843692748728</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.13">
+	<description>(BB13) ป้ายคิงส์ยนต์ ป้ายที่ติดตั้งบนพื้นดิน</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">13</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">คิงส์ยนต์</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97982</SimpleData>
+		<SimpleData name="longitude ">102.0861</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0861,14.97982,184.401132349522</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.14">
+	<description>(BB14) บริษัท ค็อกพิท ไอแอม ไทร์เซ็นเตอร์ป้ายบนส่วนหนึ่งส่วนใด ของอาคาร ๖๖ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">14</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">66</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท ค็อกพิท ไอแอม ไทร์เซ็นเตอร์</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9804668</SimpleData>
+		<SimpleData name="longitude ">102.0712577</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0712577,14.9804668,179.846954380915</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.15">
+	<description>(BB15) บริษัท ปิโตรเลียมไทย คอร์ปอเรชั่น จำกัด ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">15</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท ปิโตรเลียมไทย คอร์ปอเรชั่น จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.979327</SimpleData>
+		<SimpleData name="longitude ">102.085259</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.085259,14.979327,183.613770393673</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.16">
+	<description>(BB16)  ป้ายที่ติดตั้งบนพื้นดิน (สำเพ้ง)</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">16</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">สำเพ็ง</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.95775</SimpleData>
+		<SimpleData name="longitude ">102.05011</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.05011,14.95775,188.391216566226</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.17">
+	<description>(BB17) ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">17</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.94937</SimpleData>
+		<SimpleData name="longitude ">102.09756</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09756,14.94937,199.54662000439</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.18">
+	<description>(BB18) ป้ายสถานีน้ำมันบางจาก ป้ายที่ติดตั้งบนพื้นดินสูง ๒๐ เมตร </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">18</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">20</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บางจาก</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.95308</SimpleData>
+		<SimpleData name="longitude ">102.02862</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.02862,14.95308,200.132667900196</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.19">
+	<description>(BB19) ป้ายโตโยต้าชัวร์ ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">19</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">โตโยต้าชัวร์</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97836</SimpleData>
+		<SimpleData name="longitude ">102.07151</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.07151,14.97836,191.95831364106</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.20">
+	<description>(BB20) ป้ายโตโยต้าชัวร์ ไทยเย็นยูสคาร์ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">20</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท โตโยต้า ไทยเย็น จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.978691</SimpleData>
+		<SimpleData name="longitude ">102.071691</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.071691,14.978691,185.471125762494</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.21">
+	<description>(BB21) ป้ายตั้งบนอาคาร พื้นที่ ๒๗.๘ ตร.ม. </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">21</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">27.8</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.87635509</SimpleData>
+		<SimpleData name="longitude ">102.10844791</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.108447907224,14.8763550946595,185.108601693233</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.22">
+	<description>(BB22) บริษัท ราชสีมา ศูนย์ล้อเซอร์วิส จำกัด (ค็อกพิท) ป้ายบนส่วนหนึ่งส่วนใด ของอาคาร ๖๖ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">22</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">66</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท ราชสีมา ศูนย์ล้อเซอร์วิส จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.979499</SimpleData>
+		<SimpleData name="longitude ">102.09528</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09528,14.979499,245.22535676941</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.23">
+	<description>(BB23) บริษัท ราชสีมา ศูนย์ล้อเซอร์วิส จำกัด (ค็อกพิท)ป้ายบนส่วนหนึ่งส่วนใด ของอาคาร ๖๖ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">23</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">66</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท ราชสีมา ศูนย์ล้อเซอร์วิส จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.979499</SimpleData>
+		<SimpleData name="longitude ">102.09528</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09528,14.979499,187.108615985791</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.24">
+	<description>(BB24) บริษัท ราชสีมา ศูนย์ล้อเซอร์วิส จำกัด (ค็อกพิท)ป้ายบนดาดฟ้าอาคาร ของอาคาร ๖๖ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">24</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">66</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท ราชสีมา ศูนย์ล้อเซอร์วิส จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.979499</SimpleData>
+		<SimpleData name="longitude ">102.09528</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09528,14.979499,188.604811563247</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.25">
+	<description>(BB25) บริษัท เจ เอส วัน ออโตเวิร์ค จำกัด ป้ายบนดาดฟ้าอาคาร ๕๐ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">25</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">50</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท เจ เอส วัน ออโตเวิร์ค จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97499</SimpleData>
+		<SimpleData name="longitude ">102.06492</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.06492,14.97499,183.895496224947</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.26">
+	<description>(BB26) บริษัท เจ เอส วัน ออโตเวิร์ค จำกัด ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">26</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท เจ เอส วัน ออโตเวิร์ค จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97499</SimpleData>
+		<SimpleData name="longitude ">102.06492</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.06492,14.97499,189.312368988024</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.27">
+	<description>(BB27) บริษัท ฮีโน่ นครราชสีมา จำกัด ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">27</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท ฮีโน่ นครราชสีมา จำกั</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.958918</SimpleData>
+		<SimpleData name="longitude ">102.045019</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.045019,14.958918,184.542719296925</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.28">
+	<description>(BB28) ธนาคารออมสิน สาขาจอมพล ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">28</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">ธนาคารออมสิน</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.975363</SimpleData>
+		<SimpleData name="longitude ">102.110743</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.110743,14.975363,199.132392764791</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.29">
+	<description>(BB29) ห้างหุ้นส่วนจำกัด เซ่งฮงราชสีมา ป้ายบนส่วนหนึ่งส่วนใด ของอาคาร ๖๖ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">29</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">66</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">ห้างหุ้นส่วนจำกัด เซ่งฮงราชสีมา</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.979499</SimpleData>
+		<SimpleData name="longitude ">102.09528</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09528,14.979499,198.405440802634</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.30">
+	<description>(BB30) บริษัท สินเจริญยางยนต์ (๑๙๙๙) จำกัด ป้ายบนส่วนหนึ่งส่วนใด ของอาคาร ๖๖ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">30</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">66</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท สินเจริญยางยนต์ (๑๙๙๙) จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.980142</SimpleData>
+		<SimpleData name="longitude ">102.092205</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.092205,14.980142,188.637183923764</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.31">
+	<description>(BB31) ป้ายสถานีบริการน้ำมันเชื้อเพลิง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">31</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">เชลล์</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.973035</SimpleData>
+		<SimpleData name="longitude ">102.063967</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.063967,14.973035,195.215973301789</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.32">
+	<description>(BB34) ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">32</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.982299</SimpleData>
+		<SimpleData name="longitude ">102.091683</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091683,14.982299,205.040034223212</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.33">
+	<description>(BB33) ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคารป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">33</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.981836</SimpleData>
+		<SimpleData name="longitude ">102.091794</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091794,14.981836,96.9088137783387</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.34">
+	<description>ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">34</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.981836</SimpleData>
+		<SimpleData name="longitude ">102.091794</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091794,14.981836,187.287395064562</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.35">
+	<description>(BB35) ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">35</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.981836</SimpleData>
+		<SimpleData name="longitude ">102.091794</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091794,14.981836,190.68554783967</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.36">
+	<description>(BB36) ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">36</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.981836</SimpleData>
+		<SimpleData name="longitude ">102.091794</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091794,14.981836,189.555085990821</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.37">
+	<description>(BB37) ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">37</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.981836</SimpleData>
+		<SimpleData name="longitude ">102.091794</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091794,14.981836,189.540886092117</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.38">
+	<description>(BB38) ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">38</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.981836</SimpleData>
+		<SimpleData name="longitude ">102.091794</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091794,14.981836,189.539221588847</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.39">
+	<description>(BB39) ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">39</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.981836</SimpleData>
+		<SimpleData name="longitude ">102.091794</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091794,14.981836,189.666270727683</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.40">
+	<description>(BB40) </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">40</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.981836</SimpleData>
+		<SimpleData name="longitude ">102.091794</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091794,14.981836,189.540886092117</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.41">
+	<description>(BB41) ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">41</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.981836</SimpleData>
+		<SimpleData name="longitude ">102.091794</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091794,14.981836,189.539221588847</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.42">
+	<description>(BB42) ป้ายบิ๊กซี ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">42</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.981836</SimpleData>
+		<SimpleData name="longitude ">102.091794</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091794,14.981836,189.550383652421</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.43">
+	<description>(BB43) ป้ายบริจสโตนเซลล์ ห้างหุ้นส่วนจำกัด หยวน ออโต้ไทร์ป้ายบนส่วนหนึ่งส่วนใด </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">43</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท หยวน ออโต้ไทร์ จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.989387</SimpleData>
+		<SimpleData name="longitude ">102.117162</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.117162,14.989387,187.806682922921</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.44">
+	<description>(BB44) ป้าย ป.ต.ท. ป้ายที่ติดตั้งบนพื้นดินป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">44</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">ปตท.</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.989372</SimpleData>
+		<SimpleData name="longitude ">102.117187</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.117187,14.989372,187.855262081894</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.45">
+	<description>(BB45) ป้ายสถานีน้ำมันบางจาก ป้ายที่ติดตั้งบนพื้นดิน สูง ๒๐ เมตร </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">45</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บางจาก</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.95728</SimpleData>
+		<SimpleData name="longitude ">102.041135</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.041135,14.95728,179.996780485317</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.46">
+	<description>(BB46) ป้าย ป.ต.ท. ป้ายที่ติดตั้งบนพื้นดิน</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">46</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">ปตท.</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.989709</SimpleData>
+		<SimpleData name="longitude ">102.096533</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.096533,14.989709,194.654821167706</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.47">
+	<description>(BB47) ป้ายคิงส์ยนต์ ป้ายที่ติดตั้งบนพื้นดิน</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">47</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">คิงส์ยนต์</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.959489</SimpleData>
+		<SimpleData name="longitude ">102.049911</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.049911,14.959489,183.979847537032</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.48">
+	<description>(BB48) สำเพ้งป้ายที่ติดตั้งบนพื้นดิน</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">48</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">สำเพ็ง</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9944</SimpleData>
+		<SimpleData name="longitude ">102.100505</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.100505,14.9944,195.169539447982</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.49">
+	<description>(BB49) ป้าย ปตท. ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">49</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">ปตท.</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9800161</SimpleData>
+		<SimpleData name="longitude ">102.814536</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.814536,14.9800161,195.192011409811</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.50">
+	<description>(BB50) บริษัท สินเจริญ ยางยนต์ (๑๙๙๙) จำกัด ป้ายบนดาดฟ้าอาคาร </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">50</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท สินเจริญ ยางยนต์ (๑๙๙๙) จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.980113</SimpleData>
+		<SimpleData name="longitude ">102.092232</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.092232,14.980113,175.282788785125</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.51">
+	<description>(BB51) บริษัท สยามมิชลิน จำกัด ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">51</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท สยามมิชลิน จำกัด</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.979755</SimpleData>
+		<SimpleData name="longitude ">102.095945</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.095945,14.979755,186.932493463048</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.52">
+	<description>(BB52) บริษัท บริดจสโตน เซลล์ (ประเทศไทย) จำกัดป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">52</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท บริดจสโตน เซลล์ (ประเทศไทย)</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.979293</SimpleData>
+		<SimpleData name="longitude ">102.083817</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.083817,14.979293,194.163693484734</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.53">
+	<description>(BB53) บริษัท บริดจสโตน เซลล์ (ประเทศไทย) จำกัดป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">53</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">บริษัท บริดจสโตน เซลล์ (ประเทศไทย)</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.95953</SimpleData>
+		<SimpleData name="longitude ">102.051213</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.051213,14.95953,195.997650805589</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.54">
+	<description>(BB54) นางสุนิสา สว่างสุข ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">54</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">นางสุนิสา สว่างสุข</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.957642</SimpleData>
+		<SimpleData name="longitude ">102.038648</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.038648,14.957642,193.537246725564</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.55">
+	<description>(BB55) ป้ายธนาคารไทยพาณิชย์ ป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">55</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">ธนาคารไทยพาณิชย์</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.957642</SimpleData>
+		<SimpleData name="longitude ">102.038648</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.038648,14.957642,205.052308635614</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.56">
+	<description>(BB57) ป้ายโตโยต้า ๑๙๘๘ ป้ายที่ติดตั้งบนพื้นดิน พื้นที่ ๒๙.๐๔ ตร.ม. สูง ๑๕ เมตร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">56</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">ธนาคารไทยพาณิชย์</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.957642</SimpleData>
+		<SimpleData name="longitude ">102.038648</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.038648,14.957642,185.180930786819</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.57">
+	<description>ป้ายโตโยต้า ๑๙๘๘ ป้ายที่ติดตั้งบนพื้นดิน พื้นที่ ๒๙.๐๔ ตร.ม. สูง ๑๕ เมตร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">57</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">หจก.โตโยต้าโคราช 1988 </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98858</SimpleData>
+		<SimpleData name="longitude ">102.09573</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09573,14.98858,205.084203916089</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.58">
+	<description>(BB58) ป้ายศูนย์การค้าเซ็นทรัล พลาซ่า ป้ายที่ติดตั้งบนพื้นดิน </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">58</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">เซ็นทรัล พลาซ่า </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.996871</SimpleData>
+		<SimpleData name="longitude ">102.116052</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.116052,14.996871,210.849900301964</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.59">
+	<description>(BB59) ป้ายศูนย์การค้าเซ็นทรัล พลาซ่าป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">59</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">เซ็นทรัล พลาซ่า </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.996871</SimpleData>
+		<SimpleData name="longitude ">102.11525504</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.115255036987,14.996871,180.218549325599</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.60">
+	<description>(BB60) ป้ายศูนย์การค้าเซ็นทรัล พลาซ่าป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">60</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">เซ็นทรัล พลาซ่า </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.996871</SimpleData>
+		<SimpleData name="longitude ">102.116052</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.116052,14.996871,177.040049815126</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.61">
+	<description>(BB61) ป้ายศูนย์การค้าเซ็นทรัล พลาซ่าป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">61</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">เซ็นทรัล พลาซ่า </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.996871</SimpleData>
+		<SimpleData name="longitude ">102.116052</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.116052,14.996871,185.242049439799</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.62">
+	<description>(BB62) ป้ายศูนย์การค้าเซ็นทรัล พลาซ่าป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">62</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">เซ็นทรัล พลาซ่า </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.996871</SimpleData>
+		<SimpleData name="longitude ">102.116052</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.116052,14.996871,175.337960976256</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.63">
+	<description>(BB63) ป้ายศูนย์การค้าเซ็นทรัล พลาซ่าป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">63</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">เซ็นทรัล พลาซ่า </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.996871</SimpleData>
+		<SimpleData name="longitude ">102.116052</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.116052,14.996871,185.215652014453</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.64">
+	<description>(BB64) ป้ายศูนย์การค้าเซ็นทรัล พลาซ่าป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">64</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">เซ็นทรัล พลาซ่า </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.996871</SimpleData>
+		<SimpleData name="longitude ">102.116052</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.116052,14.996871,176.953614619809</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.65">
+	<description>(BB65) ป้ายศูนย์การค้าเซ็นทรัล พลาซ่าป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">65</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">เซ็นทรัล พลาซ่า </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.996871</SimpleData>
+		<SimpleData name="longitude ">102.116052</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.116052,14.996871,175.371643477826</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.66">
+	<description>(BB66) ป้ายศูนย์การค้าเซ็นทรัล พลาซ่าป้ายบนส่วนหนึ่งส่วนใดของอาคาร</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">66</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ป้าย</SimpleData>
+		<SimpleData name="buildings_type_require">9</SimpleData>
+		<SimpleData name="owner">เซ็นทรัล พลาซ่า </SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.996871</SimpleData>
+		<SimpleData name="longitude ">102.116052</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.116052,14.996871,175.42033125463</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.67">
+	<description>(CNM01) โรงภาพยนต์ไฟว์สตาร์ มัลติเพล็กซ์ ตึก ๓ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">67</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงภาพยนต์</SimpleData>
+		<SimpleData name="buildings_type_require">4</SimpleData>
+		<SimpleData name="floor">3</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.969423</SimpleData>
+		<SimpleData name="longitude ">102.1064782</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1064782,14.969423,185.689297510806</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.68">
+	<description>(HT01) โรงแรมสีมาธานี ตึก ๗ ชั้น ๑ หลัง พื้นที่ ๔๗,๒๗๗.๒๕ ตร.ม.สูงมากกว่า ๒๓ ม.ขึ้นไปห้องพัก ๒๖๕ ห้อง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">68</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">47277.25</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">5</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97019</SimpleData>
+		<SimpleData name="longitude ">102.06367</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.06367,14.97019,194.682221911926</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.69">
+	<description>(HT02) โรงแรมบอสส์ โฮเต็ล (เดอะริช) ตึก ๔ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">69</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">5</SimpleData>
+		<SimpleData name="floor">4</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9918458</SimpleData>
+		<SimpleData name="longitude ">102.6027483</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.6027483,14.9918458,205.011261789959</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.70">
+	<description>(HT03) โรงแรมแคนทรีโคราช ตึก ๒๐ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">70</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">5</SimpleData>
+		<SimpleData name="floor">20</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97433</SimpleData>
+		<SimpleData name="longitude ">102.06466</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.06466,14.97433,208.145238913658</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.71">
+	<description>(HT04) โรงแรมฟอร์จูนราชพฤกษ์ ตึก ๑๐ ชั้น ๑ หลัง มีดาดฟ้า ขนาด ๒๔,๗๖๐.๒๕ ตร.ม.จำนวน ๑๕๙ ห้อง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">71</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">24760.25</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">5</SimpleData>
+		<SimpleData name="floor">10</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97921</SimpleData>
+		<SimpleData name="longitude ">102.09087</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09087,14.97921,189.174362329011</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.72">
+	<description>(HT05) โรงแรมโคราช โฮเต็ล ตึก ๔ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">72</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">5</SimpleData>
+		<SimpleData name="floor">4</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97601305</SimpleData>
+		<SimpleData name="longitude ">102.10309204</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.103092037537,14.9760130534419,187.061495992184</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.73">
+	<description>(HT06) โรงแรมเจ้าพระยา (เมย์ฟลาวเวอร์)ตึก ๕ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">73</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">5</SimpleData>
+		<SimpleData name="floor">5</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9737181</SimpleData>
+		<SimpleData name="longitude ">102.0955602</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0955602,14.9737181,184.398197184052</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.74">
+	<description>(HT07) โรงแรม ดิ อิมพีเรียล โฮเทล แอนด์ คอนเวนชั่นเซ็นเตอร์โคราชตึก ๑๐ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">74</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">5</SimpleData>
+		<SimpleData name="floor">10</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9923544</SimpleData>
+		<SimpleData name="longitude ">102.1214333</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1214333,14.9923544,183.529098367602</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.75">
+	<description>(SVC01) โอซาก้า ตึก ๒ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">75</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">สถานบริการ</SimpleData>
+		<SimpleData name="buildings_type_require">6</SimpleData>
+		<SimpleData name="floor">2</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9748945</SimpleData>
+		<SimpleData name="longitude ">102.08528998</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.085289982744,14.9748944959269,190.332452493394</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.76">
+	<description>(SVC02) นิวเอเซียโคราช ยุคพาเลซ อาบนวดตึก ๔ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">76</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">สถานบริการ</SimpleData>
+		<SimpleData name="buildings_type_require">6</SimpleData>
+		<SimpleData name="floor">4</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97675</SimpleData>
+		<SimpleData name="longitude ">102.09085</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09085,14.97675,263.908748337645</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.77">
+	<description>(SVC03) บ้านโคราช ตึก ๑ ชั้น ๑ หลัง ไม่รวมที่จอดรถ</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">77</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">สถานบริการ</SimpleData>
+		<SimpleData name="buildings_type_require">6</SimpleData>
+		<SimpleData name="floor">1</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9723765</SimpleData>
+		<SimpleData name="longitude ">102.1093574</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1093574,14.9723765,187.029647464323</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.78">
+	<description>(SVC04) ครัวดอกไม้กาแฟ ตึก ๑ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">78</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">สถานบริการ</SimpleData>
+		<SimpleData name="buildings_type_require">6</SimpleData>
+		<SimpleData name="floor">1</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.979251</SimpleData>
+		<SimpleData name="longitude ">102.1185877</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1185877,14.979251,190.478486921363</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.79">
+	<description>(SVC05) สถานบริการ กินซ่า อาบอบนวดตึก ๓ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">79</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">สถานบริการ</SimpleData>
+		<SimpleData name="buildings_type_require">6</SimpleData>
+		<SimpleData name="floor">3</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.972757</SimpleData>
+		<SimpleData name="longitude ">102.097029</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.097029,14.972757,190.415243024128</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.80">
+	<description>(SVC06) ทูมอร์โรว์ คลับ ตึก ๑ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">80</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">สถานบริการ</SimpleData>
+		<SimpleData name="buildings_type_require">6</SimpleData>
+		<SimpleData name="floor">1</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.973335</SimpleData>
+		<SimpleData name="longitude ">102.106059</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.106059,14.973335,189.572214531835</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.81">
+	<description>(SVC07) สิงห์โคราช ตึก ๓ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">81</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">สถานบริการ</SimpleData>
+		<SimpleData name="buildings_type_require">6</SimpleData>
+		<SimpleData name="floor">3</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.958548</SimpleData>
+		<SimpleData name="longitude ">102.059524</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.059524,14.958548,185.211245542269</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.82">
+	<description>(SVC08) พาซ่า อาบ อบ นวดตึก ๒ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">82</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">สถานบริการ</SimpleData>
+		<SimpleData name="buildings_type_require">6</SimpleData>
+		<SimpleData name="floor">2</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.973853</SimpleData>
+		<SimpleData name="longitude ">102.092705</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.092705,14.973853,185.200968141495</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.83">
+	<description>(ELBD01) ห้างสรรพสินค้าเดอะมอลล์ ตึก ๑๑ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">83</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="owner">เดอะมอลล์</SimpleData>
+		<SimpleData name="floor">11</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9799601</SimpleData>
+		<SimpleData name="longitude ">102.07665</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.07665,14.9799601,177.267646986604</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.84">
+	<description>(ELBD02) ห้างสรรพสินค้า โฮมโปร ตึก ๒ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">84</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="owner">โฮมโปร</SimpleData>
+		<SimpleData name="floor">2</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9780344</SimpleData>
+		<SimpleData name="longitude ">102.0526285</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0526285,14.9780344,182.809745241963</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.85">
+	<description>(ELBD03) ห้างสรรพสินค้าแม็คโคร สาขานครราชสีมา</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">85</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="owner">แม็คโคร</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99416</SimpleData>
+		<SimpleData name="longitude ">102.09893</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09893,14.99416,181.567112233011</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.86">
+	<description>(ELBD04) ห้างสรรพสินค้า เทอร์มินอล ๒๑ นครราชสีมา ตึก ๑๘ ชั้น มีชั้นใต้ดิน ๒ ชั้น และอาคารจอดรถ ๙ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">86</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="owner">เทอร์มินอล 21</SimpleData>
+		<SimpleData name="floor">18</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98126</SimpleData>
+		<SimpleData name="longitude ">102.08978</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.08978,14.98126,180.001134793468</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.87">
+	<description>(ELBD05) ห้างสรรพสินค้าบิ๊กซี ซุปเปอร์เซ็นเตอร์ สาขานครราชสีมา ตึก ๒ ชั้น ๑ หลัง ๔๘,๒๓๗ ตร.ม. </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">87</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">48277</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="floor">2</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9819377</SimpleData>
+		<SimpleData name="longitude ">102.091776</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091776,14.9819377,185.191885211115</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.88">
+	<description>(ELBD06) ห้างสรรพสินค้าเซ็นทรัลพลาซ่า สาขานครราชสีมา ตึก ๖ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">88</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="owner">เซ็นทรัลพลาซ่า</SimpleData>
+		<SimpleData name="floor">6</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9964978</SimpleData>
+		<SimpleData name="longitude ">102.1166314</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1166314,14.9964978,185.20071649709</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.89">
+	<description>(ELBD07) ห้างสรรพสินค้าบิ๊กซี สาขาโคราช ๒ ตึก ๑ ชั้น มีชั้นลอย </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">89</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="owner">บิ๊กซี</SimpleData>
+		<SimpleData name="floor">1</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.94944</SimpleData>
+		<SimpleData name="longitude ">102.05551</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.05551,14.94944,185.282652692192</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.90">
+	<description>(ELBD08) ห้างสรรพสินค้าโลตัส สาขาโคราช ๑ ตึก ๒ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">90</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="owner">โลตัส</SimpleData>
+		<SimpleData name="floor">2</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97787566</SimpleData>
+		<SimpleData name="longitude ">102.07061908</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.070619077939,14.9778756601363,183.789310022682</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.91">
+	<description>(ELBD09) ห้างสรรพสินค้า คลังพลาซ่า อัษฎางค์ ตึก ๗ ชั้น มีชั้นใต้ดิน ๑ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">91</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="owner">คลังพลาซ่า</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97612</SimpleData>
+		<SimpleData name="longitude ">102.10099</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.10099,14.97612,180.861618120712</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.92">
+	<description>(ELBD10) โรงแรมสีมาธานี ตึก ๗ ชั้น ๑ หลัง พื้นที่ ๔๗,๒๗๗.๒๕ ตร.ม.ห้องพัก ๒๖๕ ห้อง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">92</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">47277.25</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97019</SimpleData>
+		<SimpleData name="longitude ">102.06367</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.06367,14.97019,185.195080015614</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.93">
+	<description>(ELBD11) ห้างสรรพสินค้า คลังพลาซ่าจอมสุรางค์ตึก ๙ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">93</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">2</SimpleData>
+		<SimpleData name="owner">คลังพลาซ่า</SimpleData>
+		<SimpleData name="floor">9</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97333799</SimpleData>
+		<SimpleData name="longitude ">102.09702567</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.097025671582,14.9733379897743,185.180519854674</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.94">
+	<description>(RTBD01) พาร์ค คอนโด ดรีม นครราชสีมา (อาคาร A)๘ ชั้น สูง ๒๒.๙๐ เมตร ๒๒๕ ห้อง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">94</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="floor">8</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.95577</SimpleData>
+		<SimpleData name="longitude ">102.03027</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.03027,14.95577,214.561580754403</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.95">
+	<description>(RTBD02) พาร์ค คอนโด ดรีม นครราชสีมา (อาคาร B)๘ ชั้น สูง ๑๖.๐๐ เมตร ๑๗๘ ห้อง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">95</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="floor">8</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.95577</SimpleData>
+		<SimpleData name="longitude ">102.03027</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.03027,14.95577,189.016011923678</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.96">
+	<description>(RTBD03) ไอ - คอนโด (อาคารเอ)อาคารชุด ๗ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">96</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9816283</SimpleData>
+		<SimpleData name="longitude ">102.068859</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.068859,14.9816283,193.774992885327</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.97">
+	<description>(RTBD04) ไอ - คอนโด (อาคารบี)อาคารชุด ๗ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">97</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9821891</SimpleData>
+		<SimpleData name="longitude ">102.0687854</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0687854,14.9821891,181.494868107615</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.98">
+	<description>(RTBD05) อาคารชุด วีคอนโด (อาคาร วีว่า)อาคารชุด ๗ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">98</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="building_name">วีว่า</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9738329</SimpleData>
+		<SimpleData name="longitude ">102.0531411</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0531411,14.9738329,182.104088544939</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.99">
+	<description>(RTBD06) อาคารชุด วีคอนโด (อาคาร วีวิด)อาคารชุด ๗ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">99</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="building_name">วีวิด</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9738329</SimpleData>
+		<SimpleData name="longitude ">102.0531411</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0531411,14.9738329,193.646454287945</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.100">
+	<description>(RTBD07) อาคารชุด ซิตี้ลิงค์ คอนโด (อาคารมิลาน)อาคารชุด ตึก ๘ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">100</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="building_name">มิลาน</SimpleData>
+		<SimpleData name="floor">8</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9786882</SimpleData>
+		<SimpleData name="longitude ">102.0622509</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0622509,14.9786882,192.430771361543</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.101">
+	<description>(RTBD08) อาคารชุด ซิตี้ลิงค์ คอนโด (อาคารซินีย์)อาคารชุด ตึก ๘ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">101</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="building_name">ซินีย์</SimpleData>
+		<SimpleData name="floor">8</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9791705</SimpleData>
+		<SimpleData name="longitude ">102.062786</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.062786,14.9791705,183.21588182912</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.102">
+	<description>(RBTD09) อาคารชุด ซิตี้ลิงค์ คอนโด (อาคารไมอามี)อาคารชุด ตึก ๘ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">102</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="building_name">ไมอามี</SimpleData>
+		<SimpleData name="floor">8</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9774085</SimpleData>
+		<SimpleData name="longitude ">102.0620549</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0620549,14.9774085,186.932025106988</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.103">
+	<description>(RTBD10) อาคารชุด ซิตี้ลิงค์ คอนโด (อาคารบอสตัน)อาคารชุด ตึก ๘ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">103</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="building_name">บอสตัน</SimpleData>
+		<SimpleData name="floor">8</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9799724</SimpleData>
+		<SimpleData name="longitude ">102.0602434</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0602434,14.9799724,186.517537905459</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.104">
+	<description>(RTBD11) อาคารชุด ซิตี้ลิงค์ คอนโด (อาคารซานฟราน)อาคารชุด ตึก ๘ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">104</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="building_name">ซานฟราน</SimpleData>
+		<SimpleData name="floor">8</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97981</SimpleData>
+		<SimpleData name="longitude ">102.0667091</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0667091,14.97981,183.809073959819</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.105">
+	<description>(RTBD12) อาคารชุดสีมานครคอนโด อาคารชุด ตึก ๑๕ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">105</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="floor">15</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.985362</SimpleData>
+		<SimpleData name="longitude ">102.0944861</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0944861,14.985362,184.083184034865</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.106">
+	<description>(RTBD13) ดิ ไอซิส คอนโด (ฮอฟแมน)ตึก ๗ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">106</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9858664</SimpleData>
+		<SimpleData name="longitude ">102.1018828</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1018828,14.9858664,186.626145820094</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.107">
+	<description>(RTBD14) ดิ ไอซิส คอนโด (Mavich)ตึก ๗ ชั้น ๑ หลัง ๗๙ ห้อง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">107</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9858664</SimpleData>
+		<SimpleData name="longitude ">102.1018828</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1018828,14.9858664,181.320302644367</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.108">
+	<description>(RTBD15) เอสเซ็นท์ นครราชสีมา (อาคาร A) ตึก ๒๒ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">108</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="building_name">A</SimpleData>
+		<SimpleData name="floor">22</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9955191</SimpleData>
+		<SimpleData name="longitude ">102.1177585</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1177585,14.9955191,181.725157688423</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.109">
+	<description>(RTBD16) เอสเซ็นท์ นครราชสีมา (อาคาร B) ตึก ๒๒ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">109</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="building_name">B</SimpleData>
+		<SimpleData name="floor">22</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9955191</SimpleData>
+		<SimpleData name="longitude ">102.1177585</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1177585,14.9955191,176.970258335415</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.110">
+	<description>(RTBD17) มายคอนโด ตึก ๘ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">110</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="floor">8</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99017</SimpleData>
+		<SimpleData name="longitude ">102.12534</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.12534,14.99017,178.917563198664</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.111">
+	<description>(RTBD18) อาคาร A ๑ บริษัท สมบูรณ์ศักดิกุล จำกัด ตึก ๖ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">111</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">อพาร์ทเม้นท์</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="owner">บริษัท สมบูรณ์ศักดิกุล จำกัด</SimpleData>
+		<SimpleData name="building_name">A1</SimpleData>
+		<SimpleData name="floor">6</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99639</SimpleData>
+		<SimpleData name="longitude ">102.12826</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.12826,14.99639,177.056620390902</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.112">
+	<description>(RTBD19) อาคาร A ๒ บริษัท สมบูรณ์ศักดิกุล จำกัด ตึก ๖ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">112</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">อพาร์ทเม้นท์</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="owner">บริษัท สมบูรณ์ศักดิกุล จำกัด</SimpleData>
+		<SimpleData name="building_name">A</SimpleData>
+		<SimpleData name="floor">6</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99677</SimpleData>
+		<SimpleData name="longitude ">102.12821</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.12821,14.99677,179.21241839828</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.113">
+	<description>(RTBD21) อาคาร C ๓ บริษัท สมบูรณ์ศักดิกุล จำกัด ตึก 5 ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">113</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">อพาร์ทเม้นท์</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="owner">บริษัท สมบูรณ์ศักดิกุล จำกัด</SimpleData>
+		<SimpleData name="building_name">B</SimpleData>
+		<SimpleData name="floor">5</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99741</SimpleData>
+		<SimpleData name="longitude ">102.12795</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.12795,14.99741,178.878968749438</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.114">
+	<description>อาคาร C ๓ บริษัท สมบูรณ์ศักดิกุล จำกัด ตึก 5 ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">114</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">อพาร์ทเม้นท์</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="owner">บริษัท สมบูรณ์ศักดิกุล จำกัด</SimpleData>
+		<SimpleData name="building_name">C3</SimpleData>
+		<SimpleData name="floor">5</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99759</SimpleData>
+		<SimpleData name="longitude ">102.12828</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.12828,14.99759,179.12028633765</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.115">
+	<description>(RTBD22) อาคาร D ๔ บริษัท สมบูรณ์ศักดิกุล จำกัด ตึก 5 ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">115</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">อพาร์ทเม้นท์</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="owner">บริษัท สมบูรณ์ศักดิกุล จำกัด</SimpleData>
+		<SimpleData name="building_name">D4</SimpleData>
+		<SimpleData name="floor">5</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99768</SimpleData>
+		<SimpleData name="longitude ">102.12851</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.12851,14.99768,179.366542773409</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.116">
+	<description>(RTBD23) อาคาร E ๕ บริษัท สมบูรณ์ศักดิกุล จำกัด ตึก 5 ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">116</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">อพาร์ทเม้นท์</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="owner">บริษัท สมบูรณ์ศักดิกุล จำกัด</SimpleData>
+		<SimpleData name="building_name">E5</SimpleData>
+		<SimpleData name="floor">5</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99772</SimpleData>
+		<SimpleData name="longitude ">102.12885</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.12885,14.99772,179.095701638302</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.117">
+	<description>(RTBD24) อาคารชุดแกรนด์ เอเวอร์ไนนท์ ตึก ๘ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">117</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">7</SimpleData>
+		<SimpleData name="floor">8</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97607</SimpleData>
+		<SimpleData name="longitude ">102.08059</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.08059,14.97607,179.170134524494</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.118">
+	<description>(PABD01) อาคารหิรัญสมโภช โรงเรียนอัสสัมชัญตึก ๒ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">118</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">หิรัญสมโภช</SimpleData>
+		<SimpleData name="floor">2</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98712423</SimpleData>
+		<SimpleData name="longitude ">102.09190093</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091900931693,14.9871242332376,185.232487897015</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.119">
+	<description>(PABD02) อาคารยิมเนเซียม ซีเมออน โรงเรียนอัสสัมชัญตึก ๓ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">119</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">ยิมเนเซียม ซีเมออน</SimpleData>
+		<SimpleData name="floor">3</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98753</SimpleData>
+		<SimpleData name="longitude ">102.09101</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09101,14.98753,182.084528958593</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.120">
+	<description>(PABD04) อาคารกาเบรียล โรงเรียนอัสสัมชัญตึก ๓ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">120</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">กาเบรียล</SimpleData>
+		<SimpleData name="floor">3</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9872</SimpleData>
+		<SimpleData name="longitude ">102.09144</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09144,14.9872,184.462867201738</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.121">
+	<description>(PABD03) อาคารสโมสรและสระว่ายน้ำ โรงเรียนอัสสัมชัญตึก ๒ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">121</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">สโมสร</SimpleData>
+		<SimpleData name="floor">2</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98753</SimpleData>
+		<SimpleData name="longitude ">102.09101</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09101,14.98753,183.695984422123</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.122">
+	<description>(PABD05) อาคารอาแลง วังกาแวร์ โรงเรียนอัสสัมชัญตึก ๔ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">122</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">อาแลง</SimpleData>
+		<SimpleData name="floor">4</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98699</SimpleData>
+		<SimpleData name="longitude ">102.091</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091,14.98699,183.942955595632</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.123">
+	<description>(PABD06) อาคารบงฟอร์ต โรงเรียนอัสสัมชัญตึก ๒ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">123</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">บงฟอร์ต</SimpleData>
+		<SimpleData name="floor">2</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98682</SimpleData>
+		<SimpleData name="longitude ">102.09204</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09204,14.98682,184.105669552855</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.124">
+	<description>(PABD07) อาคารสัพพัญญู โรงเรียนอัสสัมชัญตึก ๕ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">124</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">สัพพัญญู</SimpleData>
+		<SimpleData name="floor">5</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98718</SimpleData>
+		<SimpleData name="longitude ">102.091191</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.091191,14.98718,181.429731121775</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.125">
+	<description>(PABD08) อาคารอัสสัมชัญ โรงเรียนอัสสัมชัญตึก ๓ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">125</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">อัสสัมชัญ</SimpleData>
+		<SimpleData name="floor">3</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9862</SimpleData>
+		<SimpleData name="longitude ">102.09154</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09154,14.9862,184.066851441114</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.126">
+	<description>(PABD09) อาคารสิรินธร โรงเรียนอัสสัมชัญตึก ๖ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">126</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">สิรินธร</SimpleData>
+		<SimpleData name="floor">6</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98651</SimpleData>
+		<SimpleData name="longitude ">102.09119</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09119,14.98651,185.625989864768</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.127">
+	<description>(PABD10) อาคารเยรีนาเชลี โรงเรียนอัสสัมชัญตึก ๖ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">127</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">เยรีนาเชลี</SimpleData>
+		<SimpleData name="floor">6</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98515</SimpleData>
+		<SimpleData name="longitude ">102.09259</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09259,14.98515,183.544112131723</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.128">
+	<description>(PABD11) สถานีขนส่งผู้โดยสาร จ.นครราชสีมา แห่งที่ ๒ตึก ๒ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">128</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">สถานีขนส่งผู้โดยสาร</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="floor">2</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9891</SimpleData>
+		<SimpleData name="longitude ">102.09469</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09469,14.9891,181.108001912451</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.129">
+	<description>(PABD12) อาคาร ซี.พี.ทาวเวอร์ นครราชสีมาตึก ๖ ชั้น ๑ หลัง ๙,๗๗๐ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">129</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">9770</SimpleData>
+		<SimpleData name="building_type"></SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="building_name">ซี.พี.ทาวเวอร์</SimpleData>
+		<SimpleData name="floor">6</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.955</SimpleData>
+		<SimpleData name="longitude ">102.03036</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.03036,14.955,182.345894907013</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.130">
+	<description>(PABD13) เมืองไทยประกันชีวิต ตึก ๖ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">130</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="owner">เมืองไทยประกันชีวิต</SimpleData>
+		<SimpleData name="floor">6</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99448</SimpleData>
+		<SimpleData name="longitude ">102.12742</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.12742,14.99448,194.673980834518</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.131">
+	<description>(PABD14) โรงพยาบาลเดอะโกเดนเกท ตึก ๔ ชั้น มีดาดฟ้า ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">131</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงพยาบาล</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="floor">4</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9730139</SimpleData>
+		<SimpleData name="longitude ">102.1013479</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1013479,14.9730139,186.811814917477</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.132">
+	<description>(PABD15) โรงเรียนมารีย์วิทยา ตึก ๗ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">132</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงเรียน</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97471</SimpleData>
+		<SimpleData name="longitude ">102.07901</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.07901,14.97471,185.575533651757</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.133">
+	<description>(PABD16) ท็อฟฟี่ โฮลเซลล์ ตึก ๒ ชั้น จำนวน ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">133</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="floor">2</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9717</SimpleData>
+		<SimpleData name="longitude ">102.07</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.07,14.9717,192.076087131646</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.134">
+	<description>(PABD17) เชนต์แอนน์ตึก ๗ ชั้น ๑ หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">134</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">วิทยาลัย</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.970629</SimpleData>
+		<SimpleData name="longitude ">102.082504</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.082504,14.970629,190.589965983582</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.135">
+	<description>(PABD18) โรงพยาบาลราชสีมาฮอสพิทอล ตึก ๗ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">135</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงพยาบาล</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="floor">7</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.975591</SimpleData>
+		<SimpleData name="longitude ">102.086786</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.086786,14.975591,192.558520251575</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.136">
+	<description>(PABD19) โรงแรมแคนทรีโคราช ตึก ๔ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">136</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">3</SimpleData>
+		<SimpleData name="floor">4</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97433</SimpleData>
+		<SimpleData name="longitude ">102.06466</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.06466,14.97433,192.095339681963</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.137">
+	<description>(TBD01) โรงพยายบาลกรุงเทพ - ราชสีมา ตึก 10 ชั้น 1 หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">137</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงพยาบาล</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="floor">10</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98179243</SimpleData>
+		<SimpleData name="longitude ">102.07280981</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.072809811153,14.9817924338188,190.897397950986</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.138">
+	<description>(TBD02) โรงพยายบาลเซนต์เมรี ตึก 10 ชั้น 1 หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">138</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงพยาบาล</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="floor">10</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98687</SimpleData>
+		<SimpleData name="longitude ">102.09321</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09321,14.98687,182.557752245355</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.139">
+	<description>(TBD03) โรงแรมแคนทรีโคราช ตึก ๒๐ ชั้น </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">139</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="floor">20</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97433</SimpleData>
+		<SimpleData name="longitude ">102.06466</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.06466,14.97433,184.898189488242</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.140">
+	<description>(TBD04) โรงแรม ดิ อิมพีเรียล โฮเทล แอนด์ คอนเวนชั่นเซ็นเตอร์ โคราชตึก ๑๐ ชั้น ๑ หลัง  </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">140</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="floor">10</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9923544</SimpleData>
+		<SimpleData name="longitude ">102.1214333</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1214333,14.9923544,179.822954820027</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.141">
+	<description>(TBD05) ห้างสรรพสินค้า เทอร์มินอล ๒๑ นครราชสีมา </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">141</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="owner">เทอร์มินอล 21</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98126</SimpleData>
+		<SimpleData name="longitude ">102.08978</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.08978,14.98126,183.806615329142</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.142">
+	<description>(TBD06) โรงพยาบาล ป.แพทย์ ๒ ตึก ๑๗ ชั้น ๑ หลัง มีชั้นใต้ดิน พื้นที่ ๒๙,๙๔๙ ตร.ม.</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">142</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">29949</SimpleData>
+		<SimpleData name="building_type">โรงพยาบาล</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="floor">17</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9732747</SimpleData>
+		<SimpleData name="longitude ">102.1102884</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.1102884,14.9732747,189.732155391388</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.143">
+	<description>(TBD07) โรงแรมฟอร์จูนราชพฤกษ์ ตึก ๑๐ ชั้น ๑ หลัง มีดาดฟ้าขนาด๒๔,๗๖๐.๒๕ ตร.ม. จำนวน ๑๕๙ ห้อง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">143</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="area">24760.25</SimpleData>
+		<SimpleData name="building_type">โรงแรม</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="floor">10</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.979046</SimpleData>
+		<SimpleData name="longitude ">102.09092</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.09092,14.979046,184.775525690008</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.144">
+	<description>(TBD08) เอสเซ็นท์ นครราชสีมา (อาคาร A)ตึก ๒๒ ชั้น ๑ หลัง </description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">144</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="building_name">อาคาร A</SimpleData>
+		<SimpleData name="floor">22</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99531762</SimpleData>
+		<SimpleData name="longitude ">102.11787853</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.117878525815,14.9953176221186,181.254608449557</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.145">
+	<description>(TBD09) เอสเซ็นท์ นครราชสีมา (อาคาร B)ตึก ๒๒ ชั้น ๑ หลัง 14.9955191102.1177585</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">145</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="building_name">อาคาร B</SimpleData>
+		<SimpleData name="floor">22</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.99509205</SimpleData>
+		<SimpleData name="longitude ">102.11819163</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.118191625677,14.9950920464266,180.315326871455</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.146">
+	<description>(TBD10) ห้างสรรพสินค้าเดอะมอลล์ ตึก ๑๑ ชั้น</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">146</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="floor">11</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.98008973</SimpleData>
+		<SimpleData name="longitude ">102.07620185</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.076201848201,14.9800897258622,199.920415069458</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.147">
+	<description>(TBD11) ห้างสรรพสินค้าคลังพลาซ่าจอมสุรางค์ ตึก 9 ชั้น 1 หลัง</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">147</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">ห้างสรรพสินค้า</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="floor">9</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.97327107</SimpleData>
+		<SimpleData name="longitude ">102.09727848</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.097278481718,14.9732710661212,194.176242402341</coordinates></Point>
+  </Placemark>
+  <Placemark id="building__point_nakhon_ratchasima_03300102.148">
+	<description>(TBD12) อาคารชุดสีมานครคอนโด</description>
+	<ExtendedData><SchemaData schemaUrl="#building__point_nakhon_ratchasima_03300102">
+		<SimpleData name="id">148</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="building_type">คอนโด</SimpleData>
+		<SimpleData name="buildings_type_require">1</SimpleData>
+		<SimpleData name="subdistrict_name ">ในเมือง</SimpleData>
+		<SimpleData name="district_name ">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province_name ">นครราชสีมา</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="latitude ">14.9852172</SimpleData>
+		<SimpleData name="longitude ">102.0944847</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.0944847,14.9852172,0</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="hospital_nakhon_ratchasima_03300102" id="hospital_nakhon_ratchasima_03300102">
+	<SimpleField name="id" type="string"></SimpleField>
+	<SimpleField name="timestamp" type="string"></SimpleField>
+	<SimpleField name="begin" type="string"></SimpleField>
+	<SimpleField name="end" type="string"></SimpleField>
+	<SimpleField name="altitudeMode" type="string"></SimpleField>
+	<SimpleField name="tessellate" type="int"></SimpleField>
+	<SimpleField name="extrude" type="int"></SimpleField>
+	<SimpleField name="visibility" type="int"></SimpleField>
+	<SimpleField name="drawOrder" type="int"></SimpleField>
+	<SimpleField name="icon" type="string"></SimpleField>
+	<SimpleField name="owner" type="string"></SimpleField>
+	<SimpleField name="address" type="string"></SimpleField>
+	<SimpleField name="phone" type="string"></SimpleField>
+	<SimpleField name="municipality_code" type="string"></SimpleField>
+	<SimpleField name="subdistrict_code" type="string"></SimpleField>
+	<SimpleField name="district_code" type="string"></SimpleField>
+	<SimpleField name="province_code" type="string"></SimpleField>
+	<SimpleField name="created_date" type="string"></SimpleField>
+	<SimpleField name="created_by" type="string"></SimpleField>
+	<SimpleField name="updated_date" type="string"></SimpleField>
+	<SimpleField name="updated_by" type="string"></SimpleField>
+	<SimpleField name="latitude" type="float"></SimpleField>
+	<SimpleField name="longitude" type="float"></SimpleField>
+	<SimpleField name="municipality_name" type="string"></SimpleField>
+	<SimpleField name="subdistrict" type="string"></SimpleField>
+	<SimpleField name="district" type="string"></SimpleField>
+	<SimpleField name="province" type="string"></SimpleField>
+</Schema>
+<Folder><name>hospital_nakhon_ratchasima_03300102</name>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.1">
+	<name>โรงพยาบาล ป.แพทย์ 2</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">0</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">294 ถ.มหาดไทย ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 234 999</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97314695</SimpleData>
+		<SimpleData name="longitude">102.11024321</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.110243208468,14.9731469500954</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.2">
+	<name>โรงพยาบาลเดอะโกลเดนเกท</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">1</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">34 ถ.มหาดไทย ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 243 733</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.9728418</SimpleData>
+		<SimpleData name="longitude">102.10136401</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.101364005438,14.9728418026523</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.3">
+	<name>โรงพยาบาลกรุงเทพราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">2</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">1308/9 ถ.มิตรภาพ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 015 999</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98189356</SimpleData>
+		<SimpleData name="longitude">102.07257789</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.072577885566,14.981893564582</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.4">
+	<name>โรงพยาบาลเซนต์เมรี่</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">3</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">307 ถ.มิตรภาพ-หนองคาย ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 240 240</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98683423</SimpleData>
+		<SimpleData name="longitude">102.09314481</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.093144811741,14.9868342301958</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.5">
+	<name>โรงพยาบาลมหาราชนครราชสีมา</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">4</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">กระทรวงสาธารณสุข</SimpleData>
+		<SimpleData name="address">49 ถ.ช้างเผือก ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 235 000</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98470082</SimpleData>
+		<SimpleData name="longitude">102.10328186</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.103281861666,14.9847008178377</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.6">
+	<name>โรงพยาบาลจิตเวชนครราชสีมาราชนครินทร์</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">5</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">กระทรวงสาธารณสุข</SimpleData>
+		<SimpleData name="address">86 ถ.ช้างเผือก ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 233 999</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98371045</SimpleData>
+		<SimpleData name="longitude">102.10488864</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.104888640999,14.9837104542746</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.7">
+	<name>โรงพยาบาล ป.แพทย์ 1</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">6</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">45-53 ถ.ไชยณรงค์ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 234 999</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97388411</SimpleData>
+		<SimpleData name="longitude">102.10609282</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.106092819655,14.9738841053101</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.8">
+	<name>โรงพยาบาลราชสีมา ฮอสพิทอล</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">7</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เอกชน</SimpleData>
+		<SimpleData name="address">398 ถ.สุรนารี ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 263 777</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.9758774</SimpleData>
+		<SimpleData name="longitude">102.08663853</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.086638530564,14.9758773986062</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.9">
+	<name>ศูนย์บริการสาธารณสุข 1 (โพธิ์กลาง)</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">8</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">965 ถ.โพธิ์กลาง ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 230 766</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.97392527</SimpleData>
+		<SimpleData name="longitude">102.085293</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.085293002393,14.9739252683688</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.10">
+	<name>ศูนย์บริการสาธารณสุข 2 (ทุ่งสว่าง)</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">9</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">76/1 ซ.3 ถ.พายัพทิศ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 256 241</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.9740022</SimpleData>
+		<SimpleData name="longitude">102.11895746</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.118957463491,14.9740022014283</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.11">
+	<name>ศูนย์บริการสาธารณสุข 3 (สวนพริกไทย)</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">10</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">ซ.24 ถ.มุขมนตรี ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 281 848</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.96858785</SimpleData>
+		<SimpleData name="longitude">102.05045821</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.050458208031,14.9685878476615</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.12">
+	<name>ศูนย์บริการสาธารณสุข 4 (การเคหะ)</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">11</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">1020/2 ซ.หมู่บ้านการเคหะแห่งชาติเคหะชุมชนนครราชสีมา 26 ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">0442 214 289</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.94626654</SimpleData>
+		<SimpleData name="longitude">102.04085863</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.040858632181,14.9462665438448</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.13">
+	<name>ศูนย์บริการสาธารณสุข 6 (วัดศาลาทอง)</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">12</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">477/2 ถ.ไชยณรงค์ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 241 600</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.96511798</SimpleData>
+		<SimpleData name="longitude">102.107034</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.107034001534,14.9651179811121</coordinates></Point>
+  </Placemark>
+  <Placemark id="hospital_nakhon_ratchasima_03300102.14">
+	<name>ศูนย์พัฒนาฟื้นฟูผู้สูงอายุและผู้พิการ (เพาะชำ)</name>
+	<ExtendedData><SchemaData schemaUrl="#hospital_nakhon_ratchasima_03300102">
+		<SimpleData name="id">13</SimpleData>
+		<SimpleData name="tessellate">-1</SimpleData>
+		<SimpleData name="extrude">0</SimpleData>
+		<SimpleData name="visibility">-1</SimpleData>
+		<SimpleData name="owner">เทศบาลนครนครราชสีมา</SimpleData>
+		<SimpleData name="address">126 ถ.มิตรภาพ ต.ในเมือง อ.เมือง จ.นครราชสีมา 30000</SimpleData>
+		<SimpleData name="phone">044 300 820</SimpleData>
+		<SimpleData name="municipality_code">03300102</SimpleData>
+		<SimpleData name="subdistrict_code">4300101</SimpleData>
+		<SimpleData name="district_code">43001</SimpleData>
+		<SimpleData name="province_code">430</SimpleData>
+		<SimpleData name="created_by"></SimpleData>
+		<SimpleData name="latitude">14.98334123</SimpleData>
+		<SimpleData name="longitude">102.0928058</SimpleData>
+		<SimpleData name="municipality_name">ทน.นครราชสีมา</SimpleData>
+		<SimpleData name="subdistrict">ในเมือง</SimpleData>
+		<SimpleData name="district">เมืองนครราชสีมา</SimpleData>
+		<SimpleData name="province">นครราชสีมา</SimpleData>
+	</SchemaData></ExtendedData>
+      <Point><coordinates>102.092805799476,14.9833412268327</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>
